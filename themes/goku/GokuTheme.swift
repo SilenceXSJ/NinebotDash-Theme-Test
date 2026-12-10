@@ -11,8 +11,8 @@ import Foundation
 // order: 1130
 // name: GOKU
 // shortTag: 七龙珠八形态
-// subtitle: 居中悟空主舞台 · 战斗力探测器 × 龙珠雷达 × 八形态爆气
-// description: 原创七龙珠专属仪表布局。悟空居中主舞台，两侧对称气焰/电量双弧环抱；左侧战斗力探测器（Scouter）实时显示车速、功率与战斗力，右侧内置动态胶囊公司龙珠雷达与能量核心，顶部悬浮状态条集成时间/天气/里程/胎压，底部中心扩散龟派气功充能轨实时点亮小时候至自在极意八大形态。
+// subtitle: 左侧悟空八形态爆气 · 龟派气功充能 · 居中元气弹球形码表
+// description: 大胆开放式七龙珠专属仪表布局。悟空立于左侧全高主舞台并随功率切换小时候至自在极意八大形态，释放动态龟派气功能量流直注屏幕正中的立体元气弹球形码表；球体四周汇聚宇宙元气粒子、环形等离子光弧与270°速度爆气环；右侧采用无框悬浮胶囊公司龙珠雷达与极简电量核心，视觉开阔通透。
 // author: SilenceXSJ
 // authorUrl: https://github.com/SilenceXSJ
 // appearance: dark
@@ -57,33 +57,33 @@ private let gokuStages: [GokuStagePalette] = [
         index: 0, code: "KID", shortCn: "小时候", cnTitle: "小 时 候", engTag: "FLYING NIMBUS",
         assetName: "goku_stage_1", threshold: 0.00,
         primary: rgba(56.0, 189.0, 248.0), secondary: rgba(250.0, 204.0, 21.0), danger: rgba(251.0, 146.0, 60.0),
-        bgGlow: rgba(16.0, 66.0, 118.0), coreWhite: rgba(244.0, 251.0, 255.0),
-        bpBase: 10.0, bpPeak: 260.0, portraitScale: 0.90,
-        auraIntensity: 0.36, hasLightning: false, hasDebris: false, hasEnergyOrb: false, hasStardust: false, isNimbus: true
+        bgGlow: rgba(14.0, 62.0, 118.0), coreWhite: rgba(244.0, 251.0, 255.0),
+        bpBase: 10.0, bpPeak: 260.0, portraitScale: 0.92,
+        auraIntensity: 0.42, hasLightning: false, hasDebris: false, hasEnergyOrb: false, hasStardust: false, isNimbus: true
     ),
     GokuStagePalette(
-        index: 1, code: "BASE", shortCn: "黑发", cnTitle: "长 大 黑 发", engTag: "BASE FORM",
+        index: 1, code: "BASE", shortCn: "黑发", cnTitle: "长 大 黑 发", engTag: "GENKIDAMA",
         assetName: "goku_stage_2", threshold: 0.08,
-        primary: rgba(34.0, 197.0, 94.0), secondary: rgba(134.0, 239.0, 172.0), danger: rgba(249.0, 115.0, 22.0),
-        bgGlow: rgba(14.0, 74.0, 44.0), coreWhite: rgba(240.0, 255.0, 246.0),
-        bpBase: 416.0, bpPeak: 9000.0, portraitScale: 0.95,
-        auraIntensity: 0.54, hasLightning: false, hasDebris: false, hasEnergyOrb: false, hasStardust: false, isNimbus: false
+        primary: rgba(56.0, 189.0, 248.0), secondary: rgba(125.0, 211.0, 252.0), danger: rgba(249.0, 115.0, 22.0),
+        bgGlow: rgba(12.0, 74.0, 110.0), coreWhite: rgba(240.0, 252.0, 255.0),
+        bpBase: 416.0, bpPeak: 9000.0, portraitScale: 0.96,
+        auraIntensity: 0.60, hasLightning: false, hasDebris: false, hasEnergyOrb: false, hasStardust: false, isNimbus: false
     ),
     GokuStagePalette(
         index: 2, code: "SSJ1", shortCn: "超1", cnTitle: "超 赛 1", engTag: "SUPER SAIYAN",
         assetName: "goku_stage_3", threshold: 0.22,
         primary: rgba(250.0, 204.0, 21.0), secondary: rgba(254.0, 240.0, 138.0), danger: rgba(249.0, 115.0, 22.0),
         bgGlow: rgba(132.0, 88.0, 10.0), coreWhite: rgba(255.0, 252.0, 232.0),
-        bpBase: 15000.0, bpPeak: 150000.0, portraitScale: 0.97,
-        auraIntensity: 0.78, hasLightning: false, hasDebris: false, hasEnergyOrb: false, hasStardust: false, isNimbus: false
+        bpBase: 15000.0, bpPeak: 150000.0, portraitScale: 0.98,
+        auraIntensity: 0.80, hasLightning: false, hasDebris: false, hasEnergyOrb: false, hasStardust: false, isNimbus: false
     ),
     GokuStagePalette(
         index: 3, code: "SSJ2", shortCn: "超2", cnTitle: "超 赛 2", engTag: "SUPER SAIYAN 2",
         assetName: "goku_stage_4", threshold: 0.38,
         primary: rgba(234.0, 179.0, 8.0), secondary: rgba(96.0, 165.0, 250.0), danger: rgba(255.0, 96.0, 48.0),
         bgGlow: rgba(114.0, 78.0, 14.0), coreWhite: rgba(248.0, 252.0, 255.0),
-        bpBase: 180000.0, bpPeak: 360000.0, portraitScale: 0.98,
-        auraIntensity: 0.90, hasLightning: true, hasDebris: true, hasEnergyOrb: false, hasStardust: false, isNimbus: false
+        bpBase: 180000.0, bpPeak: 360000.0, portraitScale: 0.99,
+        auraIntensity: 0.92, hasLightning: true, hasDebris: true, hasEnergyOrb: false, hasStardust: false, isNimbus: false
     ),
     GokuStagePalette(
         index: 4, code: "SSJ3", shortCn: "超3", cnTitle: "超 赛 3", engTag: "SUPER SAIYAN 3",
@@ -91,48 +91,47 @@ private let gokuStages: [GokuStagePalette] = [
         primary: rgba(249.0, 115.0, 22.0), secondary: rgba(253.0, 224.0, 71.0), danger: rgba(239.0, 68.0, 68.0),
         bgGlow: rgba(148.0, 48.0, 10.0), coreWhite: rgba(255.0, 246.0, 226.0),
         bpBase: 400000.0, bpPeak: 800000.0, portraitScale: 1.00,
-        auraIntensity: 1.02, hasLightning: true, hasDebris: true, hasEnergyOrb: false, hasStardust: false, isNimbus: false
+        auraIntensity: 1.04, hasLightning: true, hasDebris: true, hasEnergyOrb: false, hasStardust: false, isNimbus: false
     ),
     GokuStagePalette(
         index: 5, code: "SSG", shortCn: "超神", cnTitle: "超 赛 神 · 红", engTag: "SAIYAN GOD",
         assetName: "goku_stage_6", threshold: 0.68,
         primary: rgba(220.0, 38.0, 38.0), secondary: rgba(251.0, 113.0, 133.0), danger: rgba(255.0, 184.0, 48.0),
         bgGlow: rgba(142.0, 16.0, 28.0), coreWhite: rgba(255.0, 242.0, 244.0),
-        bpBase: 850000.0, bpPeak: 1400000.0, portraitScale: 0.98,
-        auraIntensity: 0.98, hasLightning: false, hasDebris: true, hasEnergyOrb: false, hasStardust: false, isNimbus: false
+        bpBase: 850000.0, bpPeak: 1400000.0, portraitScale: 0.99,
+        auraIntensity: 1.00, hasLightning: false, hasDebris: true, hasEnergyOrb: false, hasStardust: false, isNimbus: false
     ),
     GokuStagePalette(
-        index: 6, code: "SSB", shortCn: "超蓝", cnTitle: "超 赛 蓝", engTag: "SUPER SAIYAN BLUE",
+        index: 6, code: "SSB", shortCn: "超蓝", cnTitle: "超 赛 蓝", engTag: "KAMEHAMEHA BLUE",
         assetName: "goku_stage_7", threshold: 0.81,
         primary: rgba(6.0, 182.0, 212.0), secondary: rgba(56.0, 189.0, 248.0), danger: rgba(129.0, 140.0, 248.0),
         bgGlow: rgba(8.0, 92.0, 138.0), coreWhite: rgba(236.0, 253.0, 255.0),
-        bpBase: 1500000.0, bpPeak: 3200000.0, portraitScale: 0.99,
-        auraIntensity: 1.10, hasLightning: false, hasDebris: true, hasEnergyOrb: true, hasStardust: false, isNimbus: false
+        bpBase: 1500000.0, bpPeak: 3200000.0, portraitScale: 1.00,
+        auraIntensity: 1.12, hasLightning: false, hasDebris: true, hasEnergyOrb: true, hasStardust: false, isNimbus: false
     ),
     GokuStagePalette(
         index: 7, code: "UI", shortCn: "极意", cnTitle: "自 在 极 意", engTag: "ULTRA INSTINCT",
         assetName: "goku_stage_8", threshold: 0.92,
         primary: rgba(226.0, 232.0, 240.0), secondary: rgba(167.0, 139.0, 250.0), danger: rgba(56.0, 189.0, 248.0),
         bgGlow: rgba(64.0, 44.0, 134.0), coreWhite: rgba(252.0, 253.0, 255.0),
-        bpBase: 5000000.0, bpPeak: 9999999.0, portraitScale: 1.01,
-        auraIntensity: 1.16, hasLightning: false, hasDebris: true, hasEnergyOrb: false, hasStardust: true, isNimbus: false
+        bpBase: 5000000.0, bpPeak: 9999999.0, portraitScale: 1.02,
+        auraIntensity: 1.18, hasLightning: false, hasDebris: true, hasEnergyOrb: false, hasStardust: true, isNimbus: false
     )
 ]
 
-private let gokuNight = rgba(5.0, 7.0, 14.0)
-private let gokuGlassDark = rgba(8.0, 13.0, 24.0, 0.72)
+private let gokuNight = rgba(4.0, 6.0, 14.0)
 private let gokuDragonOrange = rgba(251.0, 146.0, 60.0)
 private let gokuDragonGold = rgba(250.0, 204.0, 21.0)
 private let gokuDragonStarRed = rgba(220.0, 38.0, 38.0)
 private let gokuRadarGreen = rgba(34.0, 224.0, 128.0)
 private let gokuSenzuGreen = rgba(34.0, 245.0, 142.0)
+private let gokuGenkiCyan = rgba(56.0, 189.0, 248.0)
 private let gokuRed = rgba(255.0, 44.0, 58.0)
 private let gokuAmber = rgba(255.0, 154.0, 36.0)
 private let gokuTransitionSec = 0.44
 private let gokuHoldLockSec = 0.55
 private let gokuHysteresis = 0.028
 
-// Fixed normalized (dx, dy) coordinates inside the Dragon Radar dish for the 7 Dragon Balls
 private let gokuRadarBlipsX: [Double] = [0.00, -0.44, 0.46, -0.26, 0.34, -0.52, 0.16]
 private let gokuRadarBlipsY: [Double] = [-0.52, -0.20, -0.24, 0.38, 0.32, 0.14, 0.54]
 
@@ -144,24 +143,23 @@ private struct GokuState {
     let kiNorm: Double
 }
 
-// Original Dragon Ball 4-Zone Architecture:
-// 1. topBar (floating Scouter status header: clock, active form pill, weather, trip, tires)
-// 2. centerStage (dead-center Goku arena + twin flanking Ki/Battery arcs)
-// 3. leftWing (Scouter Speed & Battle Power visor)
-// 4. rightWing (Capsule Corp Dragon Radar + Energy Core)
-// 5. bottomRail (Center-out Kamehameha Ki Surge Bar + 8-Form Evolution Track)
+// Bold Open-Canvas Dragon Ball Architecture (v2.0):
+// 1. topBar       (slim floating header: clock, 4-star orb, form title | weather, trip, tires)
+// 2. leftHero     (full-height Goku stage on the left, frameless, charging the center orb)
+// 3. centerOrb    (massive Genkidama / Kamehameha Energy Sphere Speedometer dead-center)
+// 4. rightHud     (airy frameless Dragon Radar + Capsule Battery & Range)
+// 5. bottomRail   (slim 8-form evolution track + thin Ki surge hairline)
 private struct GokuFrame {
     let ctx: DashThemeContext
     let stage: ResponsiveStage
     let screen: DashRect
     let topBar: DashRect
     let bottomRail: DashRect
-    let leftWing: DashRect
-    let rightWing: DashRect
-    let centerLane: DashRect
-    let heroCenterX: Double
-    let heroCenterY: Double
-    let twinArcRadius: Double
+    let leftHero: DashRect
+    let rightHud: DashRect
+    let orbCenterX: Double
+    let orbCenterY: Double
+    let orbRadius: Double
     let mapMix: Double
     let state: GokuState
 }
@@ -185,21 +183,6 @@ private func gokuLabel(_ c: DashCanvas, _ text: String, _ x: Double, _ y: Double
     c.drawText(text: text, x: x, y: y, size: size, weight: DashFontWeight.bold, color: color, align: align, monoDigits: true)
 }
 
-private func gokuChamferPath(_ r: DashRect, _ cut: Double) -> DashPath {
-    let c = dMin(cut, dMin(r.width * 0.35, r.height * 0.35))
-    let p = DashPath()
-    p.moveTo(r.minX + c, r.minY)
-    p.lineTo(r.maxX - c, r.minY)
-    p.lineTo(r.maxX, r.minY + c)
-    p.lineTo(r.maxX, r.maxY - c)
-    p.lineTo(r.maxX - c, r.maxY)
-    p.lineTo(r.minX + c, r.maxY)
-    p.lineTo(r.minX, r.maxY - c)
-    p.lineTo(r.minX, r.minY + c)
-    p.close()
-    return p
-}
-
 private func gokuStarPath(_ cx: Double, _ cy: Double, _ outerR: Double, _ innerR: Double) -> DashPath {
     let p = DashPath()
     for i in 0..<10 {
@@ -218,37 +201,31 @@ private func gokuStarPath(_ cx: Double, _ cy: Double, _ outerR: Double, _ innerR
 }
 
 private func gokuDragonBallOrb(_ c: DashCanvas, _ cx: Double, _ cy: Double, _ radius: Double,
-                               _ stars: Int, _ lit: Bool, _ accent: DashColor, _ alpha: Double) {
-    if lit {
-        c.drawRadialGradient(
-            cx: cx - radius * 0.22, cy: cy - radius * 0.24, radius: radius * 1.15,
-            colors: [
-                rgba(255.0, 245.0, 175.0, 0.96 * alpha),
-                withAlpha(gokuDragonOrange, 0.94 * alpha),
-                rgba(194.0, 65.0, 12.0, 0.92 * alpha)
-            ],
-            locations: [0.0, 0.52, 1.0]
-        )
-        c.drawArc(cx: cx, cy: cy, radius: radius, startDeg: 0.0, endDeg: 360.0,
-                  color: withAlpha(accent, 0.72 * alpha), lineWidth: dMax(1.0, radius * 0.14), cap: DashLineCap.round)
-        c.fillCircle(cx: cx - radius * 0.30, cy: cy - radius * 0.30, radius: radius * 0.18,
-                     color: rgba(255.0, 255.0, 240.0, 0.78 * alpha))
-        let starR = radius * (stars <= 1 ? 0.44 : 0.24)
-        if stars == 1 {
-            c.fillPath(path: gokuStarPath(cx, cy, starR, starR * 0.44), color: withAlpha(gokuDragonStarRed, 0.94 * alpha))
-        } else {
-            let count = iClamp(stars, 1, 4)
-            let ring = radius * 0.36
-            for i in 0..<count {
-                let a = -DASH_PI * 0.5 + toDouble(i) * 2.0 * DASH_PI / toDouble(count)
-                c.fillPath(path: gokuStarPath(cx + ring * dCos(a), cy + ring * dSin(a), starR, starR * 0.44),
-                           color: withAlpha(gokuDragonStarRed, 0.92 * alpha))
-            }
-        }
+                               _ stars: Int, _ accent: DashColor, _ alpha: Double) {
+    c.drawRadialGradient(
+        cx: cx - radius * 0.22, cy: cy - radius * 0.24, radius: radius * 1.15,
+        colors: [
+            rgba(255.0, 245.0, 175.0, 0.96 * alpha),
+            withAlpha(gokuDragonOrange, 0.94 * alpha),
+            rgba(194.0, 65.0, 12.0, 0.92 * alpha)
+        ],
+        locations: [0.0, 0.52, 1.0]
+    )
+    c.drawArc(cx: cx, cy: cy, radius: radius, startDeg: 0.0, endDeg: 360.0,
+              color: withAlpha(accent, 0.72 * alpha), lineWidth: dMax(1.0, radius * 0.14), cap: DashLineCap.round)
+    c.fillCircle(cx: cx - radius * 0.30, cy: cy - radius * 0.30, radius: radius * 0.18,
+                 color: rgba(255.0, 255.0, 240.0, 0.78 * alpha))
+    let starR = radius * (stars <= 1 ? 0.44 : 0.24)
+    if stars == 1 {
+        c.fillPath(path: gokuStarPath(cx, cy, starR, starR * 0.44), color: withAlpha(gokuDragonStarRed, 0.94 * alpha))
     } else {
-        c.fillCircle(cx: cx, cy: cy, radius: radius, color: withAlpha(gokuDragonOrange, 0.12 * alpha))
-        c.drawArc(cx: cx, cy: cy, radius: radius, startDeg: 0.0, endDeg: 360.0,
-                  color: withAlpha(accent, 0.34 * alpha), lineWidth: dMax(1.0, radius * 0.11), cap: DashLineCap.round)
+        let count = iClamp(stars, 1, 4)
+        let ring = radius * 0.36
+        for i in 0..<count {
+            let a = -DASH_PI * 0.5 + toDouble(i) * 2.0 * DASH_PI / toDouble(count)
+            c.fillPath(path: gokuStarPath(cx + ring * dCos(a), cy + ring * dSin(a), starR, starR * 0.44),
+                       color: withAlpha(gokuDragonStarRed, 0.92 * alpha))
+        }
     }
 }
 
@@ -305,7 +282,7 @@ private func gokuStageIndexForPower(_ norm: Double) -> Int {
 
 private func gokuInstantPowerNorm(_ ctx: DashThemeContext) -> Double {
     let speed = dClamp(ctx.fx.speedFrac, 0.0, 1.0)
-    var raw: Double
+    var raw = 0.0
     if ctx.signals.hasPower {
         let out = dClamp(ctx.power.outputFrac, 0.0, 1.0)
         if ctx.s.speedKmh < 1.5 && out < 0.03 {
@@ -360,22 +337,6 @@ private func gokuAdvanceState(_ ctx: DashThemeContext, _ wasGoku: Bool, _ lastSt
     return GokuState(activeIndex: active, previousIndex: previous, transRemainSec: transRem, holdSec: hold, kiNorm: ki)
 }
 
-private func gokuAvoidOverlay(_ lane: DashRect, _ mask: DashRect) -> DashRect {
-    if mask.maxX <= lane.minX || mask.minX >= lane.maxX || mask.maxY <= lane.minY || mask.minY >= lane.maxY {
-        return lane
-    }
-    let left = dMax(0.0, mask.minX - lane.minX)
-    let right = dMax(0.0, lane.maxX - mask.maxX)
-    let above = dMax(0.0, mask.minY - lane.minY)
-    let below = dMax(0.0, lane.maxY - mask.maxY)
-    if dMin(lane.height, dMax(left, right)) >= dMin(lane.width, dMax(above, below)) {
-        let width = dMax(left, right)
-        return DashRect(x: left >= right ? lane.x : lane.maxX - width, y: lane.y, width: width, height: lane.height)
-    }
-    let height = dMax(above, below)
-    return DashRect(x: lane.x, y: above >= below ? lane.y : lane.maxY - height, width: lane.width, height: height)
-}
-
 private func gokuLayout(_ ctx: DashThemeContext, _ state: GokuState) -> GokuFrame {
     let stage = resolveResponsiveStage(ctx: ctx, policy: UpperLayoutPolicy.expandHeroWhenNoNav)
     let work = stage.workRect
@@ -385,41 +346,30 @@ private func gokuLayout(_ ctx: DashThemeContext, _ state: GokuState) -> GokuFram
     let mapMix = mapMode ? stage.navMixEase : 0.0
     let navLeft = stage.navDockedLeft
 
-    let padX = mWx(m, 18.0)
-    let topH = mHy(m, 44.0)
-    let bottomH = mHy(m, 46.0)
+    // Slim header & bottom rail so 84% of vertical space belongs to Goku + Spirit Bomb Core
+    let topH = mHy(m, 36.0)
+    let bottomH = mHy(m, 36.0)
     let topBar = DashRect(x: work.minX, y: work.minY, width: work.width, height: topH)
     let bottomRail = DashRect(x: work.minX, y: work.maxY - bottomH, width: work.width, height: bottomH)
 
-    let bodyTop = topBar.maxY + mHy(m, 6.0)
-    let bodyBottom = bottomRail.minY - mHy(m, 6.0)
+    let bodyTop = topBar.maxY + mHy(m, 2.0)
+    let bodyBottom = bottomRail.minY - mHy(m, 2.0)
     let bodyH = dMax(120.0, bodyBottom - bodyTop)
 
-    // Symmetrical 3-column Dragon Ball architecture: Left Scouter (29%) | Center Goku Arena (42%) | Right Radar & Capsule Core (29%)
-    let wingW = work.width * 0.285
-    let leftWing = DashRect(x: work.minX + padX, y: bodyTop, width: wingW, height: bodyH)
-    let rightWing = DashRect(x: work.maxX - padX - wingW, y: bodyTop, width: wingW, height: bodyH)
+    // Left Hero Zone: Goku stands tall & open on the left (34% width, full height)
+    let leftW = work.width * 0.34
+    let leftHero = DashRect(x: work.minX + mWx(m, 6.0), y: bodyTop - mHy(m, 4.0), width: leftW, height: bodyH + mHy(m, 6.0))
 
-    // When map is docked on one side, smoothly shift Goku slightly toward the open side
-    let centerDefaultX = work.midX
-    let shiftedX = navLeft ? (work.midX + work.width * 0.075) : (work.midX - work.width * 0.075)
-    let heroCenterX = dLerp(centerDefaultX, shiftedX, mapMix)
-    let heroCenterY = bodyTop + bodyH * 0.50
+    // Right Open HUD Zone: Airy frameless Dragon Radar + Capsule Battery (25% width)
+    let rightW = work.width * 0.255
+    let rightHud = DashRect(x: work.maxX - mWx(m, 16.0) - rightW, y: bodyTop + mHy(m, 6.0), width: rightW, height: bodyH - mHy(m, 12.0))
 
-    var lane = DashRect(
-        x: leftWing.maxX - mWx(m, 16.0),
-        y: bodyTop - mHy(m, 4.0),
-        width: (rightWing.minX + mWx(m, 16.0)) - (leftWing.maxX - mWx(m, 16.0)),
-        height: bodyH + mHy(m, 6.0)
-    )
-    if let fk = ctx.screen.floatingKeepout {
-        lane = gokuAvoidOverlay(lane, fk)
-    }
-    for mask in ctx.screen.extraKeepouts {
-        lane = gokuAvoidOverlay(lane, mask)
-    }
-
-    let twinArcRadius = dMin(bodyH * 0.48, work.width * 0.215)
+    // Dead-center Spirit Bomb / Kamehameha Energy Sphere Speedometer
+    let baseOrbX = work.minX + work.width * 0.525
+    let navShift = navLeft ? (work.width * 0.085) : (-work.width * 0.065)
+    let orbCenterX = dLerp(baseOrbX, baseOrbX + navShift, mapMix)
+    let orbCenterY = bodyTop + bodyH * 0.50
+    let orbRadius = dMin(bodyH * 0.445, work.width * 0.215) * dLerp(1.0, 0.88, mapMix)
 
     return GokuFrame(
         ctx: ctx,
@@ -427,12 +377,11 @@ private func gokuLayout(_ ctx: DashThemeContext, _ state: GokuState) -> GokuFram
         screen: DashRect(x: 0.0, y: 0.0, width: ctx.screen.width, height: ctx.screen.height),
         topBar: topBar,
         bottomRail: bottomRail,
-        leftWing: leftWing,
-        rightWing: rightWing,
-        centerLane: lane,
-        heroCenterX: heroCenterX,
-        heroCenterY: heroCenterY,
-        twinArcRadius: twinArcRadius,
+        leftHero: leftHero,
+        rightHud: rightHud,
+        orbCenterX: orbCenterX,
+        orbCenterY: orbCenterY,
+        orbRadius: orbRadius,
         mapMix: mapMix,
         state: state
     )
@@ -465,38 +414,44 @@ public func drawGokuTheme(canvas: DashCanvas, powerFX: PowerFXState, reactiveFX:
         let settle = gokuQuartOut(dClamp((transP - 0.32) / 0.68, 0.0, 1.0))
         zoom = transP < 0.32 ? dLerp(1.0, 1.07, transP / 0.32) : dLerp(1.13, 1.0, settle)
         let shakeDecay = (1.0 - transP) * (1.0 - transP) * powerAmp
-        let amp = mPx(ctx.metrics, 9.0) * shakeDecay
+        let amp = mPx(ctx.metrics, 8.5) * shakeDecay
         shakeX = amp * dSin(ctx.now * 116.0)
         shakeY = amp * dCos(ctx.now * 132.0)
     } else if displayStage.index >= 3 && state.kiNorm > 0.38 {
-        let hum = mPx(ctx.metrics, 1.45) * smoothstep((state.kiNorm - 0.38) / 0.62)
+        let hum = mPx(ctx.metrics, 1.35) * smoothstep((state.kiNorm - 0.38) / 0.62)
         shakeX = hum * dSin(ctx.now * 54.0)
         shakeY = hum * dCos(ctx.now * 61.0)
     }
 
     let portrait = gokuPortraitRect(frame, displayStage, zoom)
 
-    // 1. Full-bleed Dragon Ball cosmic backdrop + manga speed-lines + 4-Star celestial halo
+    // 1. Open Cosmic Dragon Ball Backdrop + Speed-Lines radiating from Center Spirit Bomb
     canvas.save()
-    canvas.translate(dx: shakeX * 0.65, dy: shakeY * 0.65)
-    gokuBackdrop(canvas, frame, displayStage, portrait)
+    canvas.translate(dx: shakeX * 0.55, dy: shakeY * 0.55)
+    gokuBackdrop(canvas, frame, displayStage)
     canvas.restore()
 
-    // 2. Main clipped HUD + Center-Stage Goku Arena
+    // 2. Main Clipped HUD Layer
     canvas.save()
     canvas.clipOutKeepouts()
 
-    // Center-Stage Goku & multi-layer live aura FX
+    // 3. Left-Stage Goku + Live Aura + Kamehameha Energy Stream feeding the Center Orb
     canvas.save()
     canvas.translate(dx: shakeX, dy: shakeY)
-    gokuTwinHaloArcs(canvas, frame, displayStage)
     gokuGroundVortex(canvas, frame, displayStage, portrait)
     gokuAuraBack(canvas, frame, displayStage, portrait)
+    gokuKamehamehaStream(canvas, frame, displayStage, portrait)
     gokuPortrait(canvas, frame, displayStage, portrait)
     gokuAuraFront(canvas, frame, displayStage, portrait)
     canvas.restore()
 
-    // Navigation viewport overlay when active
+    // 4. Dead-Center Genkidama / Kamehameha Energy Sphere Speedometer
+    canvas.save()
+    canvas.translate(dx: shakeX * 0.45, dy: shakeY * 0.45)
+    gokuSpiritBombSpeedometer(canvas, frame, displayStage)
+    canvas.restore()
+
+    // 5. Navigation Map Overlay (when active)
     let dock = frame.stage.navSlot.rect
     if frame.mapMix > 0.015 {
         let visible = DashRect(x: dock.x, y: dock.y, width: dock.width, height: dock.height * frame.mapMix)
@@ -511,33 +466,19 @@ public func drawGokuTheme(canvas: DashCanvas, powerFX: PowerFXState, reactiveFX:
                               ctx: frame.ctx, pal: pal, frameStyle: NavFrameStyle.seamlessVignette)
     }
 
-    // 3. Left Wing: Scouter Speed & Battle Power Visor (adapts below map if docked left)
-    let leftBox: DashRect
-    if frame.mapMix > 0.02 && frame.stage.navDockedLeft {
-        let top = dLerp(frame.leftWing.minY, dock.maxY + mHy(ctx.metrics, 6.0), frame.mapMix)
-        leftBox = DashRect(x: frame.leftWing.x, y: top, width: frame.leftWing.width, height: dMax(84.0, frame.bottomRail.minY - top - mHy(ctx.metrics, 6.0)))
-    } else {
-        leftBox = frame.leftWing
-    }
-    gokuLeftScouterWing(canvas, frame, displayStage, leftBox)
-
-    // 4. Right Wing: Capsule Corp Dragon Radar + Energy Core (adapts below map if docked right)
-    let rightBox: DashRect
+    // 6. Right Airy Frameless HUD (Dragon Radar + Capsule Battery & Range)
+    var rightBox = frame.rightHud
     if frame.mapMix > 0.02 && !frame.stage.navDockedLeft {
-        let top = dLerp(frame.rightWing.minY, dock.maxY + mHy(ctx.metrics, 6.0), frame.mapMix)
-        rightBox = DashRect(x: frame.rightWing.x, y: top, width: frame.rightWing.width, height: dMax(84.0, frame.bottomRail.minY - top - mHy(ctx.metrics, 6.0)))
-    } else {
-        rightBox = frame.rightWing
+        let top = dLerp(frame.rightHud.minY, dock.maxY + mHy(ctx.metrics, 6.0), frame.mapMix)
+        rightBox = DashRect(x: frame.rightHud.x, y: top, width: frame.rightHud.width, height: dMax(84.0, frame.bottomRail.minY - top - mHy(ctx.metrics, 6.0)))
     }
-    gokuRightRadarWing(canvas, frame, displayStage, rightBox)
+    gokuRightOpenHud(canvas, frame, displayStage, rightBox)
 
-    // 5. Top Scouter HUD Header (replaces EVA's bottom footer)
-    gokuTopScouterBar(canvas, frame, displayStage)
+    // 7. Slim Top Header + Slim Bottom 8-Form Evolution Track
+    gokuTopHeader(canvas, frame, displayStage)
+    gokuBottomEvolutionRail(canvas, frame, displayStage)
 
-    // 6. Bottom Center-Out Kamehameha Ki Surge Rail + 8-Form Evolution Track
-    gokuBottomKamehamehaRail(canvas, frame, displayStage)
-
-    // 7. Transformation burst flash
+    // 8. Transformation Burst Flash centered on the Spirit Bomb & Goku
     if changing {
         gokuTransitionFlash(canvas, frame, previous, current, portrait, transP)
     }
@@ -546,159 +487,384 @@ public func drawGokuTheme(canvas: DashCanvas, powerFX: PowerFXState, reactiveFX:
 
 private func gokuPortraitRect(_ f: GokuFrame, _ g: GokuStagePalette, _ zoom: Double) -> DashRect {
     let m = f.ctx.metrics
-    let lane = f.centerLane
+    let lane = f.leftHero
     let t = f.ctx.now
 
-    // Expressive live motion: Flying Nimbus glides & banks; powered forms heave with breathing ki
-    let floatAmp = g.isNimbus ? mHy(m, 14.0) : mHy(m, 4.8 + 0.85 * toDouble(g.index))
+    let floatAmp = g.isNimbus ? mHy(m, 14.0) : mHy(m, 4.5 + 0.8 * toDouble(g.index))
     let floatFreq = g.isNimbus ? 2.1 : (2.6 + 0.45 * toDouble(g.index))
     let bob = floatAmp * dSin(t * floatFreq)
-    let driftX = g.isNimbus ? mWx(m, 9.0) * dCos(t * 1.35) : mWx(m, 2.0) * dSin(t * 3.1)
+    let driftX = g.isNimbus ? mWx(m, 8.0) * dCos(t * 1.35) : mWx(m, 2.0) * dSin(t * 3.1)
 
     let bottom = dMin(f.bottomRail.minY - mHy(m, 2.0), lane.maxY)
-    let availH = dMax(60.0, bottom - lane.minY)
-    let maxHByWidth = lane.width / gokuSpriteAspect
+    let availH = dMax(80.0, bottom - lane.minY)
+    let maxHByWidth = (lane.width * 1.06) / gokuSpriteAspect
     let height = dMax(0.0, dMin(availH * g.portraitScale * zoom, maxHByWidth))
     let width = height * gokuSpriteAspect
-    let x = dClamp(f.heroCenterX + driftX - width * 0.5, lane.minX, lane.maxX - width)
-    let y = bottom + (g.isNimbus ? bob - mHy(m, 14.0) : bob * 0.42) - height
+    let centerX = lane.minX + lane.width * 0.48
+    let x = dClamp(centerX + driftX - width * 0.5, lane.minX - mWx(m, 8.0), lane.maxX - width * 0.85)
+    let y = bottom + (g.isNimbus ? bob - mHy(m, 14.0) : bob * 0.40) - height
     return DashRect(x: x, y: y, width: width, height: height)
 }
 
 // ============================================================================
-// 1. DRAGON BALL COSMIC BACKDROP (100% original Dragon Ball visual language)
+// 1. OPEN COSMIC DRAGON BALL BACKDROP (Spacious, Deep, Uncluttered)
 // ============================================================================
-private func gokuBackdrop(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette, _ portrait: DashRect) {
+private func gokuBackdrop(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette) {
     let m = f.ctx.metrics
     let t = f.ctx.now
     let w = f.screen.width
     let h = f.screen.height
-    let cx = f.heroCenterX
-    let cy = f.heroCenterY
-    let energy = 0.48 + 0.52 * f.state.kiNorm + 0.28 * f.ctx.fx.nitroMix
+    let ox = f.orbCenterX
+    let oy = f.orbCenterY
+    let energy = 0.46 + 0.54 * f.state.kiNorm + 0.30 * f.ctx.fx.nitroMix
 
-    // Deep Namek / cosmic sky gradient
+    // Deep cosmic space gradient (clean & open)
     c.fillLinearGradient(
-        rect: f.screen, x1: 0.0, y1: 0.0, x2: 0.0, y2: h,
-        colors: [rgba(4.0, 6.0, 14.0), rgba(7.0, 11.0, 22.0), mixColor(gokuNight, g.bgGlow, 0.36)],
-        locations: [0.0, 0.58, 1.0]
+        rect: f.screen, x1: 0.0, y1: 0.0, x2: w, y2: h,
+        colors: [
+            mixColor(gokuNight, g.bgGlow, 0.24),
+            rgba(4.0, 7.0, 16.0),
+            rgba(3.0, 5.0, 12.0)
+        ],
+        locations: [0.0, 0.52, 1.0]
     )
 
-    // Central pulsing Ki aura atmosphere behind Goku
-    let glowR = mPx(m, 440.0 + 55.0 * dSin(t * 3.8))
+    // Wide atmospheric glow centered behind the Spirit Bomb Speedometer
+    let glowR = mPx(m, 420.0 + 50.0 * dSin(t * 3.2))
     c.drawRadialGradient(
-        cx: cx, cy: cy, radius: glowR,
+        cx: ox, cy: oy, radius: glowR,
         colors: [
-            withAlpha(g.bgGlow, 0.86 * dMin(1.0, energy)),
+            withAlpha(g.bgGlow, 0.72 * dMin(1.0, energy)),
+            withAlpha(g.primary, 0.18 * dMin(1.0, energy)),
+            withAlpha(gokuNight, 0.0)
+        ],
+        locations: [0.0, 0.46, 1.0]
+    )
+
+    // Subtle secondary Ki aura glow behind Left Goku
+    c.drawRadialGradient(
+        cx: f.leftHero.midX, cy: f.leftHero.midY + mHy(m, 16.0), radius: mPx(m, 260.0),
+        colors: [
             withAlpha(g.primary, 0.24 * dMin(1.0, energy)),
             withAlpha(gokuNight, 0.0)
         ],
-        locations: [0.0, 0.44, 1.0]
+        locations: [0.0, 1.0]
     )
 
-    // Manga radial action speed-lines (集中线) radiating from Center-Stage Goku
-    let maxR = gokuDistance(w, h) * 0.68
+    // Subtle manga radial action speed-lines converging around the Center Spirit Bomb
+    let maxR = gokuDistance(w, h) * 0.66
     let speedLines = DashPath()
-    let lineCount = 40
-    let spin = t * (0.16 + 0.38 * f.ctx.fx.speedFrac)
+    let lineCount = 34
+    let spin = t * (0.14 + 0.34 * f.ctx.fx.speedFrac)
     for i in 0..<lineCount {
-        let a = toDouble(i) * 2.0 * DASH_PI / toDouble(lineCount) + 0.025 * dSin(t * 9.0 + toDouble(i))
-        let pulse = dRem(t * (1.2 + 0.85 * f.state.kiNorm) + hashUnit(i, 17), 1.0)
-        let inner = maxR * (0.36 + 0.20 * hashUnit(i, 29) - 0.08 * pulse)
-        let len = maxR * (0.26 + 0.20 * hashUnit(i, 41))
-        let halfW = mPx(m, 1.0 + 1.8 * hashUnit(i, 13)) * (0.62 + 0.58 * energy)
-        let sx = cx + (inner + len) * dCos(a + spin * 0.02)
-        let sy = cy + (inner + len) * dSin(a + spin * 0.02)
+        let a = toDouble(i) * 2.0 * DASH_PI / toDouble(lineCount) + 0.02 * dSin(t * 8.0 + toDouble(i))
+        let pulse = dRem(t * (1.1 + 0.8 * f.state.kiNorm) + hashUnit(i, 17), 1.0)
+        let inner = maxR * (0.38 + 0.18 * hashUnit(i, 29) - 0.07 * pulse)
+        let len = maxR * (0.24 + 0.18 * hashUnit(i, 41))
+        let halfW = mPx(m, 0.9 + 1.5 * hashUnit(i, 13)) * (0.55 + 0.55 * energy)
+        let sx = ox + (inner + len) * dCos(a + spin * 0.02)
+        let sy = oy + (inner + len) * dSin(a + spin * 0.02)
         gokuStreak(speedLines, sx, sy, -len * dCos(a), -len * dSin(a), halfW)
     }
-    c.fillPath(path: speedLines, color: withAlpha(g.primary, 0.05 + 0.075 * dMin(1.0, energy)))
-
-    // Iconic 4-Star Dragon Ball celestial sphere directly behind center Goku
-    let r = f.twinArcRadius * 0.82 * (1.0 + 0.022 * dSin(t * 3.2) * energy)
-    let rot = dRem(t * (0.24 + 0.10 * toDouble(g.index)), 2.0 * DASH_PI)
-    c.drawRadialGradient(
-        cx: cx - r * 0.20, cy: cy - r * 0.20, radius: r,
-        colors: [
-            withAlpha(g.secondary, 0.15 * energy),
-            withAlpha(g.primary, 0.08 * energy),
-            withAlpha(g.primary, 0.0)
-        ],
-        locations: [0.0, 0.72, 1.0]
-    )
-    c.drawArc(cx: cx, cy: cy, radius: r, startDeg: 0.0, endDeg: 360.0,
-              color: withAlpha(g.primary, 0.26), lineWidth: mLine(m, 1.8), cap: DashLineCap.round)
-    let starDist = r * 0.42
-    let starR = r * 0.145
-    let starCol = withAlpha(g.index <= 2 ? gokuDragonStarRed : g.secondary, 0.17 + 0.08 * dSin(t * 2.4))
-    for i in 0..<4 {
-        let a = rot * 0.16 + DASH_PI * 0.25 + toDouble(i) * DASH_PI * 0.5
-        c.fillPath(path: gokuStarPath(cx + starDist * dCos(a), cy + starDist * dSin(a), starR, starR * 0.44), color: starCol)
-    }
+    c.fillPath(path: speedLines, color: withAlpha(g.primary, 0.045 + 0.065 * dMin(1.0, energy)))
 }
 
 // ============================================================================
-// 2. CENTER-STAGE SYMMETRICAL TWIN FLANKING ARCS (Left = Ki Output, Right = Battery)
+// 2. KAMEHAMEHA / GENKI ENERGY STREAM (Left Goku -> Center Speed Sphere!)
 // ============================================================================
-private func gokuTwinHaloArcs(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette) {
+private func gokuKamehamehaStream(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette, _ portrait: DashRect) {
+    guard portrait.height > 0.0 else { return }
     let m = f.ctx.metrics
+    let t = f.ctx.now
+    let ki = dClamp(f.state.kiNorm, 0.0, 1.0)
+    let regen = f.ctx.fx.loadRegenFrac > f.ctx.fx.loadOutFrac
+    let beamPrimary = regen ? gokuSenzuGreen : (g.index <= 1 ? gokuGenkiCyan : g.primary)
+    let beamSecondary = regen ? rgba(167.0, 243.0, 208.0) : g.secondary
+
+    // Origin near Goku's hands/chest on the left -> target left rim of Center Speed Sphere
+    let sx = portrait.minX + portrait.width * 0.68
+    let sy = portrait.minY + portrait.height * (g.isNimbus ? 0.46 : 0.48)
+    let ex = f.orbCenterX - f.orbRadius * 0.78
+    let ey = f.orbCenterY
+    guard ex > sx + mWx(m, 10.0) else { return }
+
+    let dx = ex - sx
+    let dy = ey - sy
+    let power = dClamp(0.32 + 0.68 * ki + 0.35 * f.ctx.fx.nitroMix, 0.28, 1.30)
+    let halfH = mHy(m, (g.isNimbus ? 10.0 : 16.0) + 18.0 * ki) * (0.92 + 0.08 * dSin(t * 24.0))
+
+    // Volumetric outer plasma cone (widens into the sphere)
+    let outer = DashPath()
+    outer.moveTo(sx, sy - halfH * 0.36)
+    outer.quadTo(sx + dx * 0.48, sy + dy * 0.48 - halfH * 0.95, ex, ey - halfH * 1.45)
+    outer.lineTo(ex, ey + halfH * 1.45)
+    outer.quadTo(sx + dx * 0.48, sy + dy * 0.48 + halfH * 0.95, sx, sy + halfH * 0.36)
+    outer.close()
+    c.fillPath(path: outer, color: withAlpha(beamPrimary, (g.isNimbus ? 0.14 : 0.24) * dMin(1.0, power)))
+
+    // Mid bright Kamehameha plasma beam
+    let mid = DashPath()
+    mid.moveTo(sx, sy - halfH * 0.20)
+    mid.quadTo(sx + dx * 0.50, sy + dy * 0.50 - halfH * 0.48, ex, ey - halfH * 0.72)
+    mid.lineTo(ex, ey + halfH * 0.72)
+    mid.quadTo(sx + dx * 0.50, sy + dy * 0.50 + halfH * 0.48, sx, sy + halfH * 0.20)
+    mid.close()
+    c.fillPath(path: mid, color: withAlpha(beamSecondary, (g.isNimbus ? 0.22 : 0.42) * dMin(1.0, power)))
+
+    // White-hot inner core filament
+    if !g.isNimbus || ki > 0.05 {
+        let core = DashPath()
+        let ch = halfH * 0.22
+        core.moveTo(sx, sy - ch * 0.5)
+        core.lineTo(ex, ey - ch)
+        core.lineTo(ex, ey + ch)
+        core.lineTo(sx, sy + ch * 0.5)
+        core.close()
+        c.fillPath(path: core, color: withAlpha(g.coreWhite, (g.isNimbus ? 0.30 : 0.65) * dMin(1.0, power)))
+    }
+
+    // Surging elliptical Kamehameha shockwave rings traveling along the stream
+    let ringCount = 3
+    for i in 0..<ringCount {
+        let u = dRem(t * (1.25 + 1.35 * ki) + toDouble(i) / toDouble(ringCount), 1.0)
+        let rx = dLerp(sx + dx * 0.08, ex, u)
+        let ry = dLerp(sy + dy * 0.08, ey, u)
+        let ringR = halfH * (0.55 + 0.85 * u)
+        let alpha = dSin(u * DASH_PI) * (g.isNimbus ? 0.35 : 0.72) * dMin(1.0, power)
+        c.save()
+        c.translate(dx: rx, dy: ry)
+        c.scale(sx: 0.32, sy: 1.0)
+        c.drawArc(cx: 0.0, cy: 0.0, radius: ringR, startDeg: 0.0, endDeg: 360.0,
+                  color: withAlpha(g.coreWhite, alpha), lineWidth: mLine(m, 3.0), cap: DashLineCap.round)
+        c.restore()
+    }
+
+    // High-speed energy motes streaming from Goku into the Speed Sphere
+    let moteCount = 12
+    for i in 0..<moteCount {
+        let u = dRem(t * (1.1 + 1.6 * ki + 0.4 * hashUnit(i, 19)) + hashUnit(i, 43), 1.0)
+        let px = dLerp(sx, ex + f.orbRadius * 0.15, u)
+        let spread = (hashUnit(i, 29) - 0.5) * 2.0 * halfH * (0.35 + 0.85 * u)
+        let py = dLerp(sy, ey, u) + spread + mHy(m, 4.0) * dSin(u * 3.0 * DASH_PI + toDouble(i))
+        let r = mPx(m, 1.8 + 2.4 * hashUnit(i, 11))
+        let a = dSin(u * DASH_PI) * 0.88
+        let col = i % 2 == 0 ? g.coreWhite : beamSecondary
+        c.fillCircle(cx: px, cy: py, radius: r, color: withAlpha(col, a))
+    }
+
+    // Blazing ignition flare at Goku's palm launch point
+    c.drawRadialGlow(
+        cx: sx, cy: sy, radius: mPx(m, 26.0 + 18.0 * ki),
+        innerColor: withAlpha(g.coreWhite, (g.isNimbus ? 0.35 : 0.75) * dMin(1.0, power)),
+        outerColor: withAlpha(beamPrimary, 0.0)
+    )
+}
+
+// ============================================================================
+// 3. DEAD-CENTER GENKIDAMA (元气弹) / KAMEHAMEHA SPHERE SPEEDOMETER
+// ============================================================================
+private func gokuSpiritBombSpeedometer(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette) {
+    let m = f.ctx.metrics
+    let t = f.ctx.now
     let fx = f.ctx.fx
-    let cx = f.heroCenterX
-    let cy = f.heroCenterY
-    let r = f.twinArcRadius
+    let cx = f.orbCenterX
+    let cy = f.orbCenterY
+    let r = f.orbRadius
 
-    // Subtle outer orbital reticle ticks around Goku
-    let rotDeg = dRem(f.ctx.now * 16.0, 360.0)
-    for i in 0..<2 {
-        let base = rotDeg + toDouble(i) * 180.0
-        c.drawArc(cx: cx, cy: cy, radius: r * 1.07, startDeg: base, endDeg: base + 26.0,
-                  color: withAlpha(g.secondary, 0.35), lineWidth: mLine(m, 1.6), cap: DashLineCap.round)
-    }
-
-    // LEFT FLANKING ARC: Ki Power Output / Senzu Regen (132° -> 228°)
     let regen = fx.loadRegenFrac > fx.loadOutFrac
-    let kiLevel = dClamp(regen ? fx.loadRegenFrac : dMax(fx.loadOutFrac, f.state.kiNorm), 0.0, 1.0)
-    let leftColor = regen ? gokuSenzuGreen : g.primary
-    c.drawArc(cx: cx, cy: cy, radius: r, startDeg: 132.0, endDeg: 228.0,
-              color: withAlpha(g.primary, 0.15), lineWidth: mLine(m, 9.0), cap: DashLineCap.round)
-    if kiLevel > 0.01 {
-        let span = 96.0 * kiLevel
-        let startDeg = regen ? (228.0 - span) : 132.0
-        let endDeg = regen ? 228.0 : (132.0 + span)
-        c.drawArc(cx: cx, cy: cy, radius: r, startDeg: startDeg, endDeg: endDeg,
-                  color: withAlpha(leftColor, 0.32), lineWidth: mLine(m, 16.0), cap: DashLineCap.round)
-        c.drawArc(cx: cx, cy: cy, radius: r, startDeg: startDeg, endDeg: endDeg,
-                  color: leftColor, lineWidth: mLine(m, 7.5), cap: DashLineCap.round)
-        c.drawArc(cx: cx, cy: cy, radius: r, startDeg: startDeg, endDeg: endDeg,
-                  color: withAlpha(g.coreWhite, 0.85), lineWidth: mLine(m, 2.4), cap: DashLineCap.round)
-        let tipDeg = regen ? startDeg : endDeg
-        let tipA = tipDeg * DASH_PI / 180.0
-        c.drawRadialGlow(cx: cx + r * dCos(tipA), cy: cy + r * dSin(tipA), radius: mPx(m, 13.0),
-                         innerColor: withAlpha(g.coreWhite, 0.90), outerColor: withAlpha(leftColor, 0.0))
+    let ki = dClamp(f.state.kiNorm, 0.0, 1.0)
+    let speedFrac = dClamp(fx.speedFrac, 0.0, 1.0)
+    let orbPrimary = regen ? gokuSenzuGreen : (g.index <= 1 ? gokuGenkiCyan : g.primary)
+    let orbSecondary = regen ? rgba(167.0, 243.0, 208.0) : g.secondary
+    let energy = dClamp(0.48 + 0.52 * ki + 0.35 * fx.nitroMix, 0.38, 1.35)
+    let pulse = 1.0 + 0.018 * dSin(t * (4.2 + 2.5 * ki))
+
+    // A. Inward-spiraling Genki (元气) light particles gathered from the universe into the sphere!
+    let genkiCount = 18
+    for i in 0..<genkiCount {
+        let p = dRem(t * (0.36 + 0.32 * ki + 0.14 * hashUnit(i, 17)) + hashUnit(i, 67), 1.0)
+        let inv = 1.0 - p
+        let dist = r * (1.02 + 0.85 * inv * inv)
+        let angle = hashUnit(i, 31) * 2.0 * DASH_PI + p * 1.15 * (i % 2 == 0 ? 1.0 : -1.0)
+        let gx = cx + dist * dCos(angle)
+        let gy = cy + dist * dSin(angle)
+        let alpha = dSin(p * DASH_PI) * (0.55 + 0.45 * dMin(1.0, energy))
+        let rad = mPx(m, 1.8 + 2.8 * hashUnit(i, 23))
+        let col = i % 3 == 0 ? g.coreWhite : orbSecondary
+        c.drawRadialGlow(cx: gx, cy: gy, radius: rad * 3.2,
+                         innerColor: withAlpha(col, 0.65 * alpha), outerColor: withAlpha(orbPrimary, 0.0))
+        c.fillCircle(cx: gx, cy: gy, radius: rad, color: withAlpha(g.coreWhite, 0.92 * alpha))
     }
 
-    // RIGHT FLANKING ARC: Capsule Battery Reserve (-48° -> +48°, filling bottom-up)
+    // B. Outer Plasma Corona halo around the Spirit Bomb
+    c.drawRadialGradient(
+        cx: cx, cy: cy, radius: r * 1.48 * pulse,
+        colors: [
+            withAlpha(orbPrimary, 0.42 * dMin(1.0, energy)),
+            withAlpha(orbPrimary, 0.16 * dMin(1.0, energy)),
+            withAlpha(orbPrimary, 0.0)
+        ],
+        locations: [0.0, 0.56, 1.0]
+    )
+
+    // C. Counter-rotating outer plasma containment arcs (spin accelerates with speed!)
+    let spin1 = dRem(t * (28.0 + 95.0 * speedFrac), 360.0)
+    let spin2 = dRem(-t * (18.0 + 62.0 * speedFrac), 360.0)
+    for i in 0..<3 {
+        let a1 = spin1 + toDouble(i) * 120.0
+        c.drawArc(cx: cx, cy: cy, radius: r * 1.13, startDeg: a1, endDeg: a1 + 44.0,
+                  color: withAlpha(orbSecondary, 0.34 + 0.26 * ki), lineWidth: mLine(m, 2.0), cap: DashLineCap.round)
+    }
+    for i in 0..<2 {
+        let a2 = spin2 + toDouble(i) * 180.0
+        c.drawArc(cx: cx, cy: cy, radius: r * 1.19, startDeg: a2, endDeg: a2 + 28.0,
+                  color: withAlpha(g.coreWhite, 0.24 + 0.24 * ki), lineWidth: mLine(m, 1.4), cap: DashLineCap.round)
+    }
+
+    // D. 3D Luminous Energy Sphere Body (dark translucent core for crystal-clear digits + Fresnel energy rim)
+    c.drawRadialGradient(
+        cx: cx, cy: cy, radius: r * 0.98 * pulse,
+        colors: [
+            rgba(6.0, 14.0, 28.0, 0.84),
+            mixColor(rgba(6.0, 14.0, 28.0, 0.78), g.bgGlow, 0.58),
+            withAlpha(orbPrimary, 0.56 * dMin(1.0, energy)),
+            withAlpha(orbSecondary, 0.88 * dMin(1.0, energy))
+        ],
+        locations: [0.0, 0.58, 0.86, 1.0]
+    )
+
+    // Specular upper-left spherical plasma highlight crescent (gives real 3D orb depth)
+    c.drawRadialGradient(
+        cx: cx - r * 0.30, cy: cy - r * 0.32, radius: r * 0.55,
+        colors: [
+            withAlpha(g.coreWhite, 0.22 + 0.10 * ki),
+            withAlpha(orbSecondary, 0.08),
+            withAlpha(orbPrimary, 0.0)
+        ],
+        locations: [0.0, 0.50, 1.0]
+    )
+
+    // Swirling internal plasma bands inside the sphere
+    let innerSpin = dRem(t * (42.0 + 110.0 * ki), 360.0)
+    c.drawArc(cx: cx, cy: cy, radius: r * 0.86, startDeg: innerSpin, endDeg: innerSpin + 78.0,
+              color: withAlpha(g.coreWhite, 0.26 + 0.22 * ki), lineWidth: mLine(m, 2.2), cap: DashLineCap.round)
+    c.drawArc(cx: cx, cy: cy, radius: r * 0.78, startDeg: innerSpin + 165.0, endDeg: innerSpin + 235.0,
+              color: withAlpha(orbSecondary, 0.24 + 0.20 * ki), lineWidth: mLine(m, 1.8), cap: DashLineCap.round)
+
+    // Crackling plasma sparks along the sphere surface when charged (SSJ1+ or high Ki)
+    if ki > 0.22 || g.hasLightning {
+        for i in 0..<4 {
+            let phase = dRem(t * 4.2 + toDouble(i) * 0.37, 1.0)
+            let flash = smoothstep(phase / 0.14) * (1.0 - smoothstep((phase - 0.18) / 0.32))
+            if flash > 0.05 {
+                let baseA = hashUnit(i, 53) * 2.0 * DASH_PI + t * 1.4
+                let arcBolt = DashPath()
+                let p0x = cx + r * 0.92 * dCos(baseA)
+                let p0y = cy + r * 0.92 * dSin(baseA)
+                arcBolt.moveTo(p0x, p0y)
+                for seg in 1...4 {
+                    let a = baseA + toDouble(seg) * 0.16
+                    let rr = r * (0.90 + (seg % 2 == 0 ? 0.11 : -0.05))
+                    arcBolt.lineTo(cx + rr * dCos(a), cy + rr * dSin(a))
+                }
+                c.strokePath(path: arcBolt, color: withAlpha(g.coreWhite, 0.85 * flash), lineWidth: mLine(m, 1.8), join: DashLineJoin.bevel)
+            }
+        }
+    }
+
+    // E. 270° Circular Speed & Ki Surge Gauge Arc around the Spirit Bomb (135° -> 405°)
+    let gaugeR = r * 1.03
+    let startDeg = 135.0
+    let totalSpan = 270.0
+    c.drawArc(cx: cx, cy: cy, radius: gaugeR, startDeg: startDeg, endDeg: startDeg + totalSpan,
+              color: withAlpha(orbPrimary, 0.18), lineWidth: mLine(m, 10.0), cap: DashLineCap.round)
+
+    // Tick notches around the 270° gauge
+    for i in 0...12 {
+        let frac = toDouble(i) / 12.0
+        let a = (startDeg + totalSpan * frac) * DASH_PI / 180.0
+        let major = i % 3 == 0
+        let innerR = gaugeR - mPx(m, major ? 12.0 : 7.0)
+        let outerR = gaugeR - mPx(m, 2.0)
+        let lit = frac <= dMax(speedFrac, ki * 0.85) + 0.02
+        let col = lit ? withAlpha(g.coreWhite, major ? 0.80 : 0.45) : withAlpha(orbPrimary, major ? 0.35 : 0.18)
+        c.drawLine(x1: cx + innerR * dCos(a), y1: cy + innerR * dSin(a),
+                   x2: cx + outerR * dCos(a), y2: cy + outerR * dSin(a),
+                   color: col, width: mLine(m, major ? 2.0 : 1.2))
+    }
+
+    let gaugeFill = dClamp(dMax(speedFrac, ki * 0.65), 0.02, 1.0)
+    let endDeg = startDeg + totalSpan * gaugeFill
+    c.drawArc(cx: cx, cy: cy, radius: gaugeR, startDeg: startDeg, endDeg: endDeg,
+              color: withAlpha(orbPrimary, 0.36), lineWidth: mLine(m, 18.0), cap: DashLineCap.round)
+    c.drawArc(cx: cx, cy: cy, radius: gaugeR, startDeg: startDeg, endDeg: endDeg,
+              color: orbPrimary, lineWidth: mLine(m, 8.2), cap: DashLineCap.round)
+    c.drawArc(cx: cx, cy: cy, radius: gaugeR, startDeg: startDeg, endDeg: endDeg,
+              color: withAlpha(g.coreWhite, 0.90), lineWidth: mLine(m, 2.6), cap: DashLineCap.round)
+
+    // Blazing comet tip at the leading edge of the Speed Arc
+    let tipA = endDeg * DASH_PI / 180.0
+    let tipX = cx + gaugeR * dCos(tipA)
+    let tipY = cy + gaugeR * dSin(tipA)
+    c.drawRadialGlow(cx: tipX, cy: tipY, radius: mPx(m, 18.0),
+                     innerColor: withAlpha(g.coreWhite, 0.96), outerColor: withAlpha(orbPrimary, 0.0))
+    c.fillCircle(cx: tipX, cy: tipY, radius: mPx(m, 4.2), color: g.coreWhite)
+
+    // F. Subtle Bottom Opening Battery Micro-Arc (54° -> 126°) tucked cleanly under the 270° gauge
     var batFrac = 0.75
     if let pct = f.ctx.battery.percent {
         batFrac = dClamp(toDouble(pct) / 100.0, 0.0, 1.0)
     }
-    let rightColor = batFrac <= 0.20 ? gokuRed : (batFrac <= 0.35 ? gokuAmber : g.secondary)
-    c.drawArc(cx: cx, cy: cy, radius: r, startDeg: -48.0, endDeg: 48.0,
-              color: withAlpha(g.secondary, 0.15), lineWidth: mLine(m, 9.0), cap: DashLineCap.round)
+    let batColor = batFrac <= 0.20 ? gokuRed : (batFrac <= 0.35 ? gokuAmber : orbSecondary)
+    c.drawArc(cx: cx, cy: cy, radius: gaugeR, startDeg: 54.0, endDeg: 126.0,
+              color: withAlpha(orbSecondary, 0.16), lineWidth: mLine(m, 5.0), cap: DashLineCap.round)
     if batFrac > 0.01 {
-        let span = 96.0 * batFrac
-        let startDeg = 48.0 - span
-        let endDeg = 48.0
-        c.drawArc(cx: cx, cy: cy, radius: r, startDeg: startDeg, endDeg: endDeg,
-                  color: withAlpha(rightColor, 0.28), lineWidth: mLine(m, 15.0), cap: DashLineCap.round)
-        c.drawArc(cx: cx, cy: cy, radius: r, startDeg: startDeg, endDeg: endDeg,
-                  color: rightColor, lineWidth: mLine(m, 7.0), cap: DashLineCap.round)
-        c.drawArc(cx: cx, cy: cy, radius: r, startDeg: startDeg, endDeg: endDeg,
-                  color: withAlpha(g.coreWhite, 0.80), lineWidth: mLine(m, 2.2), cap: DashLineCap.round)
+        let span = 72.0 * batFrac
+        c.drawArc(cx: cx, cy: cy, radius: gaugeR, startDeg: 126.0 - span, endDeg: 126.0,
+                  color: batColor, lineWidth: mLine(m, 4.6), cap: DashLineCap.round)
     }
+
+    // G. Crisp Speed & Battle Power Readout Inside the Sphere!
+    // Top curve: Live Battle Power (战斗力)
+    let bp = dLerp(g.bpBase, g.bpPeak, dClamp(0.25 + 0.75 * ki, 0.0, 1.0))
+    let bpText = bp >= 1000000.0 ? "战力 \(fmt1(bp / 10000.0))万" : "战力 \(fmt0(bp))"
+    gokuLabel(c, bpText, cx, cy - r * 0.56, dMin(mSp(m, 15.0), r * 0.115), orbSecondary, DashTextAlign.center)
+
+    // Dead Center: Giant Speed Digits
+    let speed = fmt0(dMax(0.0, f.ctx.s.speedKmh))
+    let digitCount = toDouble(iMax(1, strLen(speed)))
+    let maxPtByWidth = (r * 1.56) / (0.64 * digitCount)
+    let speedPt = dMin(dMin(mSp(m, digitCount >= 3.0 ? 104.0 : 122.0), r * 0.86), maxPtByWidth)
+
+    c.save()
+    c.translate(dx: cx, dy: cy - r * 0.03)
+    if g.index >= 4 {
+        let shift = mPx(m, 3.0)
+        c.drawText(text: speed, x: -shift, y: 0.0, size: speedPt, weight: DashFontWeight.heavy,
+                   color: withAlpha(g.danger, 0.48), align: DashTextAlign.center, monoDigits: true)
+        c.drawText(text: speed, x: shift, y: 0.0, size: speedPt, weight: DashFontWeight.heavy,
+                   color: withAlpha(orbSecondary, 0.48), align: DashTextAlign.center, monoDigits: true)
+    }
+    c.drawText(text: speed, x: 0.0, y: 0.0, size: speedPt, weight: DashFontWeight.heavy,
+               color: g.coreWhite, align: DashTextAlign.center, monoDigits: true,
+               glowColor: withAlpha(orbPrimary, 0.90))
+    c.restore()
+
+    // Below speed: km/h + live Power (W / G) or Senzu Regen
+    let mix = fx.powerMix
+    let watts = f.ctx.s.vehiclePowerWatts ?? fx.lastValidPowerWatts
+    let powerVal = mix >= 0.5 ? "\(fmt0(watts))W" : "\(fmtSigned2(f.ctx.s.longitudinalG))G"
+    let unitRowY = cy + r * 0.44
+    gokuLabel(c, "km/h", cx, unitRowY, dMin(mSp(m, 16.0), r * 0.125), withAlpha(g.coreWhite, 0.78), DashTextAlign.center)
+
+    let powerRowY = cy + r * 0.66
+    let powerLabel = regen ? "REC · \(powerVal)" : powerVal
+    gokuLabel(c, powerLabel, cx, powerRowY, dMin(mSp(m, 19.0), r * 0.145),
+              withAlpha(orbPrimary, dMax(0.45, dAbs(2.0 * mix - 1.0))), DashTextAlign.center)
 }
 
 // ============================================================================
-// 3. LIVE GOKU CHARACTER STAGE (Vortex + Flames + Breathing + Rim Halo + Front FX)
+// 4. LEFT-STAGE LIVE GOKU CHARACTER FX (Vortex + Flames + Breathing + Front FX)
 // ============================================================================
 private func gokuGroundVortex(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette, _ rect: DashRect) {
     guard rect.height > 0.0 else { return }
@@ -706,7 +872,7 @@ private func gokuGroundVortex(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePal
     let m = f.ctx.metrics
     let energy = dClamp(0.45 + 0.55 * f.state.kiNorm + 0.35 * f.ctx.fx.nitroMix, 0.0, 1.35)
     let cx = rect.midX
-    let baseY = dMin(f.bottomRail.minY - mHy(m, 4.0), rect.maxY - mHy(m, 3.0))
+    let baseY = dMin(f.bottomRail.minY - mHy(m, 3.0), rect.maxY - mHy(m, 2.0))
 
     c.save()
     c.translate(dx: cx, dy: baseY)
@@ -744,11 +910,11 @@ private func gokuAuraBack(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette
 
     if g.isNimbus {
         let wind = DashPath()
-        for i in 0..<9 {
+        for i in 0..<8 {
             let p = dRem(t * (0.78 + 0.45 * f.ctx.fx.speedFrac) + hashUnit(i, 19), 1.0)
-            let wx = rect.maxX - p * rect.width * 1.50
+            let wx = rect.maxX - p * rect.width * 1.45
             let wy = rect.minY + rect.height * (0.18 + 0.68 * hashUnit(i, 37))
-            let len = rect.width * (0.16 + 0.15 * hashUnit(i, 11))
+            let len = rect.width * (0.16 + 0.14 * hashUnit(i, 11))
             gokuStreak(wind, wx, wy, -len, mHy(m, 2.2) * dSin(t * 3.0 + toDouble(i)), mPx(m, 2.2))
         }
         c.fillPath(path: wind, color: rgba(254.0, 240.0, 138.0, 0.46))
@@ -762,7 +928,7 @@ private func gokuAuraBack(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette
 
     let flicker = 0.86 + 0.14 * dSin(t * 22.0) * dCos(t * 13.0)
     c.drawRadialGradient(
-        cx: cx, cy: cy, radius: rect.height * (0.60 + 0.06 * dSin(t * 8.5)),
+        cx: cx, cy: cy, radius: rect.height * (0.58 + 0.06 * dSin(t * 8.5)),
         colors: [
             withAlpha(g.coreWhite, 0.30 * dMin(1.0, intensity) * flicker),
             withAlpha(g.primary, 0.46 * dMin(1.0, intensity) * flicker),
@@ -771,13 +937,12 @@ private func gokuAuraBack(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette
         locations: [0.0, 0.48, 1.0]
     )
 
-    // Multi-tongue animated anime flame silhouette (outer + bright inner core)
     let tongues = 9
     for layer in 0..<2 {
         let isInner = layer == 1
         let flame = DashPath()
         let baseW = rect.width * (isInner ? 0.42 : 0.58) * (0.94 + 0.08 * flicker)
-        let maxH = rect.height * (isInner ? 0.96 : 1.10) * (0.90 + 0.14 * dMin(1.1, intensity))
+        let maxH = rect.height * (isInner ? 0.96 : 1.08) * (0.90 + 0.14 * dMin(1.1, intensity))
         flame.moveTo(cx - baseW, rect.maxY)
         for i in 0...tongues {
             let u = toDouble(i) / toDouble(tongues)
@@ -800,18 +965,17 @@ private func gokuAuraBack(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette
         c.fillPath(path: flame, color: col)
     }
 
-    // Fast rising ki streaks behind body
     let streaks = DashPath()
-    for i in 0..<16 {
+    for i in 0..<14 {
         let rate = 0.85 + 0.18 * toDouble(g.index)
         let phase = dRem(t * rate + hashUnit(i, 31), 1.0)
-        let spread = (hashUnit(i, 17) - 0.5) * rect.width * 1.00
-        let y = rect.maxY - phase * rect.height * 1.08
-        let len = rect.height * (0.14 + 0.16 * hashUnit(i, 43)) * dSin(phase * DASH_PI) * dMin(1.2, intensity)
+        let spread = (hashUnit(i, 17) - 0.5) * rect.width * 0.98
+        let y = rect.maxY - phase * rect.height * 1.06
+        let len = rect.height * (0.14 + 0.15 * hashUnit(i, 43)) * dSin(phase * DASH_PI) * dMin(1.2, intensity)
         let sway = rect.width * 0.05 * dSin(t * 7.5 + toDouble(i))
-        gokuStreak(streaks, cx + spread, y, sway, -len, mPx(m, 4.0 + 3.0 * hashUnit(i, 11)))
+        gokuStreak(streaks, cx + spread, y, sway, -len, mPx(m, 3.8 + 2.8 * hashUnit(i, 11)))
     }
-    c.fillPath(path: streaks, color: withAlpha(g.secondary, 0.50 * dMin(1.0, intensity)))
+    c.fillPath(path: streaks, color: withAlpha(g.secondary, 0.48 * dMin(1.0, intensity)))
 }
 
 private func gokuPortrait(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette, _ rect: DashRect) {
@@ -831,7 +995,6 @@ private func gokuPortrait(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette
         ? 4.6 * dSin(t * 1.65)
         : (1.1 + 0.28 * toDouble(g.index)) * dSin(t * (1.8 + 0.3 * toDouble(g.index)))
 
-    // Expanding additive ki-halo silhouette behind sprite so edges radiate live energy
     if !g.isNimbus {
         let haloPulse = 1.036 + 0.026 * dSin(t * (9.2 + 1.5 * toDouble(g.index)))
         let haloAlpha = dClamp((0.20 + 0.22 * energy + 0.12 * dSin(t * 16.0)) * g.auraIntensity, 0.14, 0.54)
@@ -850,7 +1013,6 @@ private func gokuPortrait(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette
         )
     }
 
-    // Main Goku sprite with dynamic ki glow
     c.setShadow(blur: rect.height * (0.028 + 0.020 * energy), color: withAlpha(g.primary, 0.74 + 0.24 * dMin(1.0, energy)))
     c.drawImage(
         name: g.assetName,
@@ -867,7 +1029,6 @@ private func gokuPortrait(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette
     )
     c.clearShadow()
 
-    // Subtle pulsing energy highlight pass directly over Goku at high ki / nitro
     let highlightAlpha = g.isNimbus ? 0.0 : dClamp(0.06 + 0.12 * f.state.kiNorm + 0.26 * nitro + 0.05 * dSin(t * 14.0), 0.0, 0.42)
     if highlightAlpha > 0.03 {
         c.drawImage(
@@ -885,11 +1046,10 @@ private func gokuPortrait(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette
         )
     }
 
-    // Soft bottom blend into ground ki vortex
-    let fadeH = mHy(m, 18.0)
-    let fade = DashRect(x: f.stage.workRect.x, y: f.bottomRail.minY - fadeH, width: f.stage.workRect.width, height: fadeH)
+    let fadeH = mHy(m, 16.0)
+    let fade = DashRect(x: f.stage.workRect.x, y: f.bottomRail.minY - fadeH, width: f.leftHero.width + mWx(m, 30.0), height: fadeH)
     c.fillLinearGradient(rect: fade, x1: 0.0, y1: fade.minY, x2: 0.0, y2: fade.maxY,
-                         colors: [withAlpha(gokuNight, 0.0), withAlpha(gokuNight, 0.84)])
+                         colors: [withAlpha(gokuNight, 0.0), withAlpha(gokuNight, 0.82)])
     c.restore()
 }
 
@@ -899,28 +1059,26 @@ private func gokuAuraFront(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalett
     let t = f.ctx.now
     let energy = dClamp(0.55 + 0.45 * f.state.kiNorm + 0.35 * f.ctx.fx.nitroMix, 0.0, 1.35)
 
-    // Rising ki embers in front of Goku
     if !g.isNimbus {
-        let sparkCount = g.index >= 4 ? 16 : 10
+        let sparkCount = g.index >= 4 ? 14 : 9
         for i in 0..<sparkCount {
             let rise = dRem(t * (0.58 + 0.14 * toDouble(g.index)) + hashUnit(i, 71), 1.0)
-            let sx = rect.midX + (hashUnit(i, 23) - 0.5) * rect.width * 1.06 + mPx(m, 12.0) * dSin(rise * 3.0 * DASH_PI + toDouble(i))
-            let sy = rect.maxY - rise * rect.height * 0.98
-            let a = dSin(rise * DASH_PI) * 0.86 * dMin(1.0, energy)
-            let r = mPx(m, 1.8 + 2.6 * hashUnit(i, 37))
+            let sx = rect.midX + (hashUnit(i, 23) - 0.5) * rect.width * 1.02 + mPx(m, 10.0) * dSin(rise * 3.0 * DASH_PI + toDouble(i))
+            let sy = rect.maxY - rise * rect.height * 0.96
+            let a = dSin(rise * DASH_PI) * 0.84 * dMin(1.0, energy)
+            let r = mPx(m, 1.8 + 2.4 * hashUnit(i, 37))
             let col = i % 3 == 0 ? g.coreWhite : g.secondary
             c.fillCircle(cx: sx, cy: sy, radius: r, color: withAlpha(col, a))
         }
     }
 
-    // Gravity-defying levitating pebbles rising around Goku (SSJ2+)
     if g.hasDebris {
-        for i in 0..<8 {
+        for i in 0..<7 {
             let rise = dRem(t * (0.28 + 0.06 * hashUnit(i, 19)) + hashUnit(i, 59), 1.0)
             let side = i % 2 == 0 ? -1.0 : 1.0
-            let rx = rect.midX + side * rect.width * (0.34 + 0.26 * hashUnit(i, 47)) + mPx(m, 4.0) * dSin(t * 5.0 + toDouble(i))
+            let rx = rect.midX + side * rect.width * (0.34 + 0.24 * hashUnit(i, 47)) + mPx(m, 4.0) * dSin(t * 5.0 + toDouble(i))
             let ry = rect.maxY - mHy(m, 10.0) - rise * rect.height * 0.65
-            let sz = mPx(m, 3.2 + 3.4 * hashUnit(i, 13))
+            let sz = mPx(m, 3.0 + 3.2 * hashUnit(i, 13))
             let a = dSin(rise * DASH_PI) * 0.84
             let rock = DashPath()
             rock.moveTo(rx - sz, ry)
@@ -933,14 +1091,13 @@ private func gokuAuraFront(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalett
         }
     }
 
-    // Crackling blue-white electric lightning bolts (SSJ2 & SSJ3)
     if g.hasLightning {
-        for i in 0..<7 {
+        for i in 0..<6 {
             let phase = dRem(t * 3.6 + toDouble(i) * 0.29, 1.0)
             let flash = smoothstep(phase / 0.12) * (1.0 - smoothstep((phase - 0.15) / 0.30))
             if flash > 0.04 {
                 let side = i % 2 == 0 ? -1.0 : 1.0
-                let startX = rect.midX + side * rect.width * (0.14 + 0.28 * hashUnit(i, 23))
+                let startX = rect.midX + side * rect.width * (0.14 + 0.26 * hashUnit(i, 23))
                 let startY = rect.minY + rect.height * (0.10 + 0.56 * hashUnit(i, 41))
                 let bolt = DashPath()
                 bolt.moveTo(startX, startY)
@@ -948,51 +1105,25 @@ private func gokuAuraFront(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalett
                 var py = startY
                 for seg in 1...5 {
                     let s = toDouble(seg)
-                    let jitter = (seg % 2 == 0 ? 1.0 : -1.0) * mPx(m, 14.0 + 8.0 * dSin(t * 42.0 + s + toDouble(i)))
-                    px += side * mPx(m, 11.0) + jitter * 0.72
-                    py += mPx(m, 19.0)
+                    let jitter = (seg % 2 == 0 ? 1.0 : -1.0) * mPx(m, 13.0 + 7.0 * dSin(t * 42.0 + s + toDouble(i)))
+                    px += side * mPx(m, 10.0) + jitter * 0.72
+                    py += mPx(m, 18.0)
                     bolt.lineTo(px, py)
                 }
                 let arcColor = g.index == 3 ? rgba(96.0, 165.0, 250.0) : g.secondary
-                c.strokePath(path: bolt, color: withAlpha(arcColor, 0.50 * flash * dMin(1.0, energy)), lineWidth: mLine(m, 6.2), join: DashLineJoin.bevel)
+                c.strokePath(path: bolt, color: withAlpha(arcColor, 0.50 * flash * dMin(1.0, energy)), lineWidth: mLine(m, 6.0), join: DashLineJoin.bevel)
                 c.strokePath(path: bolt, color: withAlpha(g.coreWhite, 0.96 * flash * dMin(1.0, energy)), lineWidth: mLine(m, 2.0), join: DashLineJoin.bevel)
             }
         }
     }
 
-    // Super Saiyan Blue blazing Kamehameha orb + converging rays
-    if g.hasEnergyOrb {
-        let orbX = rect.minX + rect.width * 0.34
-        let orbY = rect.minY + rect.height * 0.58
-        let pulse = 1.0 + 0.22 * dSin(t * 14.0)
-        let r = rect.width * 0.22 * pulse
-        c.drawRadialGradient(
-            cx: orbX, cy: orbY, radius: r,
-            colors: [
-                rgba(248.0, 254.0, 255.0, 0.94 * dMin(1.0, energy)),
-                rgba(56.0, 189.0, 248.0, 0.58 * dMin(1.0, energy)),
-                rgba(6.0, 182.0, 212.0, 0.0)
-            ],
-            locations: [0.0, 0.42, 1.0]
-        )
-        let rays = DashPath()
-        for i in 0..<8 {
-            let a = toDouble(i) * DASH_PI / 4.0 + t * 2.8
-            let outer = r * (1.25 + 0.35 * dSin(t * 9.0 + toDouble(i)))
-            gokuStreak(rays, orbX + outer * dCos(a), orbY + outer * dSin(a),
-                       -outer * 0.72 * dCos(a), -outer * 0.72 * dSin(a), mPx(m, 2.4))
-        }
-        c.fillPath(path: rays, color: rgba(224.0, 248.0, 255.0, 0.80))
-    }
-
-    // Ultra Instinct silver-violet stardust galaxy motes
     if g.hasStardust {
-        for i in 0..<26 {
+        for i in 0..<22 {
             let rise = dRem(t * 0.42 + hashUnit(i, 53), 1.0)
-            let sx = rect.midX + (hashUnit(i, 19) - 0.5) * rect.width * 1.14 + mPx(m, 14.0) * dSin(rise * 2.5 * DASH_PI + toDouble(i))
-            let sy = rect.maxY - rise * rect.height * 1.02
+            let sx = rect.midX + (hashUnit(i, 19) - 0.5) * rect.width * 1.12 + mPx(m, 12.0) * dSin(rise * 2.5 * DASH_PI + toDouble(i))
+            let sy = rect.maxY - rise * rect.height * 1.00
             let alpha = dSin(rise * DASH_PI) * (0.58 + 0.42 * dMin(1.0, energy))
-            let rad = mPx(m, 1.8 + 3.0 * hashUnit(i, 29))
+            let rad = mPx(m, 1.8 + 2.8 * hashUnit(i, 29))
             let col = i % 3 == 0 ? g.secondary : g.coreWhite
             c.fillCircle(cx: sx, cy: sy, radius: rad, color: withAlpha(col, alpha))
         }
@@ -1000,132 +1131,23 @@ private func gokuAuraFront(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalett
 }
 
 // ============================================================================
-// 4. LEFT WING: SCOUTER SPEED & BATTLE POWER VISOR (Original Chamfered Glass HUD)
+// 5. RIGHT OPEN FRAMELESS HUD (Floating Dragon Radar + Minimalist Capsule Battery)
 // ============================================================================
-private func gokuLeftScouterWing(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette, _ box: DashRect) {
+private func gokuRightOpenHud(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette, _ box: DashRect) {
     let m = f.ctx.metrics
-    let ki = dClamp(f.state.kiNorm, 0.0, 1.0)
-    let compact = box.height < mHy(m, 220.0)
-
-    // Chamfered Scouter visor glass card centered vertically in the left wing
-    let cardH = compact ? box.height : dMin(box.height * 0.84, mHy(m, 296.0))
-    let cardY = box.midY - cardH * 0.5
-    let card = DashRect(x: box.x, y: cardY, width: box.width, height: cardH)
-    let cut = mPx(m, 16.0)
-    let shell = gokuChamferPath(card, cut)
-
-    c.fillPath(path: shell, color: gokuGlassDark)
-    c.strokePath(path: shell, color: withAlpha(g.primary, 0.55), lineWidth: mLine(m, 1.6))
-
-    // Glowing Scouter accent bar along left edge
-    c.fillRect(
-        rect: DashRect(x: card.minX, y: card.minY + cut, width: mWx(m, 3.5), height: card.height - cut * 2.0),
-        color: g.primary
-    )
-
-    let innerX = card.minX + mWx(m, 16.0)
-    let innerMaxX = card.maxX - mWx(m, 14.0)
-
-    // Header: Scouter triangular target marker + live Battle Power (战斗力)
-    let bp = dLerp(g.bpBase, g.bpPeak, dClamp(0.25 + 0.75 * ki, 0.0, 1.0))
-    let bpText = bp >= 1000000.0 ? "\(fmt1(bp / 10000.0))万" : fmt0(bp)
-    let headerY = card.minY + mHy(m, compact ? 18.0 : 24.0)
-
-    let tri = DashPath()
-    let ts = mPx(m, 5.5)
-    tri.moveTo(innerX, headerY - ts)
-    tri.lineTo(innerX + ts * 1.4, headerY)
-    tri.lineTo(innerX, headerY + ts)
-    tri.close()
-    c.fillPath(path: tri, color: g.secondary)
-
-    gokuLabel(c, "SCOUTER", innerX + ts * 2.2, headerY, mSp(m, compact ? 12.0 : 13.5), withAlpha(g.primary, 0.92))
-    gokuLabel(c, "战力 \(bpText)", innerMaxX, headerY, mSp(m, compact ? 13.5 : 15.5), g.secondary, DashTextAlign.right)
-
-    // Subtle Scouter divider line
-    let divY = headerY + mHy(m, compact ? 14.0 : 18.0)
-    c.drawLine(x1: innerX, y1: divY, x2: innerMaxX, y2: divY, color: withAlpha(g.primary, 0.25), width: mLine(m, 1.0))
-
-    // Giant kinetic Speed digits
-    let speed = fmt0(dMax(0.0, f.ctx.s.speedKmh))
-    let speedCenterY = compact ? (card.midY + mHy(m, 4.0)) : (card.minY + card.height * 0.48)
-    let basePt = compact ? 74.0 : (strLen(speed) >= 3 ? 98.0 : 116.0)
-    let pt = dMin(mSp(m, basePt), dMin(card.height * 0.52, (card.width - mWx(m, 24.0)) / (0.68 * toDouble(strLen(speed)))))
-
-    c.save()
-    c.translate(dx: card.midX, dy: speedCenterY)
-    c.scale(sx: strLen(speed) >= 3 ? 0.94 : 1.04, sy: 1.0)
-    if g.index >= 4 {
-        let shift = mPx(m, 2.8)
-        c.drawText(text: speed, x: -shift, y: 0.0, size: pt, weight: DashFontWeight.heavy,
-                   color: withAlpha(g.danger, 0.48), align: DashTextAlign.center, monoDigits: true)
-        c.drawText(text: speed, x: shift, y: 0.0, size: pt, weight: DashFontWeight.heavy,
-                   color: withAlpha(g.secondary, 0.48), align: DashTextAlign.center, monoDigits: true)
-    }
-    c.drawText(text: speed, x: 0.0, y: 0.0, size: pt, weight: DashFontWeight.heavy, color: g.coreWhite,
-               align: DashTextAlign.center, monoDigits: true, glowColor: withAlpha(g.primary, 0.82))
-    c.restore()
-
-    // Bottom Scouter Telemetry Row: km/h + Power (W / G) + Regen status
-    let subY = card.maxY - mHy(m, compact ? 18.0 : 48.0)
-    let regen = f.ctx.fx.loadRegenFrac > f.ctx.fx.loadOutFrac
-    let loadAccent = regen ? gokuSenzuGreen : g.primary
-    let mix = f.ctx.fx.powerMix
-    let watts = f.ctx.s.vehiclePowerWatts ?? f.ctx.fx.lastValidPowerWatts
-    let valText = mix >= 0.5 ? "\(fmt0(watts))W" : "\(fmtSigned2(f.ctx.s.longitudinalG))G"
-
-    gokuLabel(c, "km/h", innerX, subY, mSp(m, compact ? 15.0 : 17.5), withAlpha(g.coreWhite, 0.78))
-    gokuLabel(c, valText, innerMaxX, subY, mSp(m, compact ? 17.0 : 21.0),
-              withAlpha(loadAccent, dMax(0.25, dAbs(2.0 * mix - 1.0))), DashTextAlign.right)
-
-    // Mini Ki waveform bar inside Scouter bottom (when full height)
-    if !compact {
-        let barY = card.maxY - mHy(m, 22.0)
-        let barW = innerMaxX - innerX
-        let barH = mHy(m, 8.0)
-        let barRect = DashRect(x: innerX, y: barY, width: barW, height: barH)
-        let track = DashPath()
-        track.addRoundedRect(barRect, barH * 0.5)
-        c.fillPath(path: track, color: withAlpha(loadAccent, 0.16))
-
-        let fillW = dMax(barH, barW * dClamp(ki, 0.04, 1.0))
-        let fillRect = DashRect(x: innerX, y: barY, width: fillW, height: barH)
-        let fillPath = DashPath()
-        fillPath.addRoundedRect(fillRect, barH * 0.5)
-        c.save()
-        c.clipPath(path: fillPath)
-        c.fillLinearGradient(
-            rect: fillRect, x1: fillRect.minX, y1: fillRect.midY, x2: fillRect.maxX, y2: fillRect.midY,
-            colors: [loadAccent, g.secondary, g.coreWhite],
-            locations: [0.0, 0.75, 1.0]
-        )
-        c.restore()
-    }
-}
-
-// ============================================================================
-// 5. RIGHT WING: CAPSULE CORP DRAGON RADAR + ENERGY CORE (100% Original DB HUD)
-// ============================================================================
-private func gokuRightRadarWing(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette, _ box: DashRect) {
-    let ctx = f.ctx
-    let m = ctx.metrics
-    let compact = box.height < mHy(m, 220.0)
-    let gap = mHy(m, 10.0)
-
+    let compact = box.height < mHy(m, 210.0)
     if compact {
-        // Compact mode when nav map shares this side: show Capsule Battery Core cleanly
-        gokuCapsuleBatteryCard(c, f, g, box, true)
+        gokuFramelessBattery(c, f, g, box, true)
         return
     }
 
-    // Upper 54%: Iconic Capsule Corp Dragon Radar (龙珠雷达) — or Turn Nav Radar in simple/compact nav mode
     let radarH = box.height * 0.54
     let radarBox = DashRect(x: box.x, y: box.y, width: box.width, height: radarH)
     gokuDragonRadarWidget(c, f, g, radarBox)
 
-    // Lower 46%: Capsule Corp Battery & Range Core
+    let gap = mHy(m, 10.0)
     let batBox = DashRect(x: box.x, y: radarBox.maxY + gap, width: box.width, height: box.maxY - radarBox.maxY - gap)
-    gokuCapsuleBatteryCard(c, f, g, batBox, false)
+    gokuFramelessBattery(c, f, g, batBox, false)
 }
 
 private func gokuDragonRadarWidget(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette, _ box: DashRect) {
@@ -1135,72 +1157,62 @@ private func gokuDragonRadarWidget(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuSta
     let nav = ctx.effectiveNav
     let simpleNav = (m.isCompactScreen || nav.simpleMode) && ctx.signals.isNavActive
 
-    let dishR = dMin(box.width * 0.44, box.height * 0.46)
-    let cx = box.midX
-    let cy = box.midY + mHy(m, 4.0)
+    let dishR = dMin(box.width * 0.42, box.height * 0.43)
+    let cx = box.midX + mWx(m, 6.0)
+    let cy = box.midY + mHy(m, 2.0)
 
-    // Outer Capsule Corp metallic bezel
     c.drawRadialGradient(
         cx: cx, cy: cy, radius: dishR * 1.12,
         colors: [
-            rgba(8.0, 32.0, 24.0, 0.88),
-            rgba(6.0, 22.0, 18.0, 0.92),
-            rgba(4.0, 12.0, 14.0, 0.95)
+            rgba(8.0, 32.0, 24.0, 0.72),
+            rgba(6.0, 20.0, 18.0, 0.80),
+            rgba(4.0, 10.0, 14.0, 0.0)
         ],
-        locations: [0.0, 0.78, 1.0]
+        locations: [0.0, 0.84, 1.0]
     )
     c.drawArc(cx: cx, cy: cy, radius: dishR, startDeg: 0.0, endDeg: 360.0,
-              color: withAlpha(g.primary, 0.78), lineWidth: mLine(m, 2.6), cap: DashLineCap.round)
-    c.drawArc(cx: cx, cy: cy, radius: dishR * 1.07, startDeg: -60.0, endDeg: 60.0,
-              color: withAlpha(g.secondary, 0.45), lineWidth: mLine(m, 1.8), cap: DashLineCap.round)
-    c.drawArc(cx: cx, cy: cy, radius: dishR * 1.07, startDeg: 120.0, endDeg: 240.0,
-              color: withAlpha(g.secondary, 0.45), lineWidth: mLine(m, 1.8), cap: DashLineCap.round)
+              color: withAlpha(g.primary, 0.68), lineWidth: mLine(m, 2.2), cap: DashLineCap.round)
 
-    // Top Capsule button nub on the Dragon Radar
     let nubW = dishR * 0.28
-    let nubH = mHy(m, 7.0)
+    let nubH = mHy(m, 6.0)
     let nub = DashPath()
     nub.addRoundedRect(DashRect(x: cx - nubW * 0.5, y: cy - dishR - nubH * 0.85, width: nubW, height: nubH), nubH * 0.4)
-    c.fillPath(path: nub, color: withAlpha(g.primary, 0.85))
+    c.fillPath(path: nub, color: withAlpha(g.primary, 0.80))
 
-    // Clip inside circular radar glass
     let clipCircle = DashPath()
     clipCircle.addRoundedRect(DashRect(x: cx - dishR, y: cy - dishR, width: dishR * 2.0, height: dishR * 2.0), dishR)
     c.save()
     c.clipPath(path: clipCircle)
 
-    // Classic Dragon Radar orthogonal green grid
-    let gridColor = withAlpha(gokuRadarGreen, 0.24)
+    let gridColor = withAlpha(gokuRadarGreen, 0.22)
     let step = dishR * 0.36
     for i in -3...3 {
         let d = toDouble(i) * step
         c.drawLine(x1: cx + d, y1: cy - dishR, x2: cx + d, y2: cy + dishR, color: gridColor, width: mLine(m, 1.0))
         c.drawLine(x1: cx - dishR, y1: cy + d, x2: cx + dishR, y2: cy + d, color: gridColor, width: mLine(m, 1.0))
     }
-    c.drawArc(cx: cx, cy: cy, radius: dishR * 0.38, startDeg: 0.0, endDeg: 360.0, color: withAlpha(gokuRadarGreen, 0.28), lineWidth: mLine(m, 1.0), cap: DashLineCap.round)
-    c.drawArc(cx: cx, cy: cy, radius: dishR * 0.74, startDeg: 0.0, endDeg: 360.0, color: withAlpha(gokuRadarGreen, 0.22), lineWidth: mLine(m, 1.0), cap: DashLineCap.round)
+    c.drawArc(cx: cx, cy: cy, radius: dishR * 0.40, startDeg: 0.0, endDeg: 360.0,
+              color: withAlpha(gokuRadarGreen, 0.26), lineWidth: mLine(m, 1.0), cap: DashLineCap.round)
+    c.drawArc(cx: cx, cy: cy, radius: dishR * 0.76, startDeg: 0.0, endDeg: 360.0,
+              color: withAlpha(gokuRadarGreen, 0.20), lineWidth: mLine(m, 1.0), cap: DashLineCap.round)
 
     if simpleNav {
-        // Smart mode: Dragon Radar transforms into Turn-by-Turn Navigation Radar!
         let glyphScale = dishR * 0.036
         drawNavTurnGlyph(canvas: c, cx: cx, cy: cy - dishR * 0.16, scale: glyphScale, maneuver: nav.maneuver, color: g.coreWhite)
         let distance = nav.maneuver == NavigationManeuver.arrive ? nav.remainingDistanceMeters : nav.nextTurnDistanceMeters
         if distance > 0.0 {
             let value = distance >= 1000.0 ? "\(fmt1(distance / 1000.0)) km" : "\(fmt0(distance)) m"
-            gokuLabel(c, value, cx, cy + dishR * 0.44, dMin(mSp(m, 20.0), dishR * 0.34), g.secondary, DashTextAlign.center)
+            gokuLabel(c, value, cx, cy + dishR * 0.44, dMin(mSp(m, 19.0), dishR * 0.34), g.secondary, DashTextAlign.center)
         }
     } else {
-        // Expanding circular radar ping wave
         let ping = dRem(t * 0.65, 1.0)
         c.drawArc(cx: cx, cy: cy, radius: dishR * ping, startDeg: 0.0, endDeg: 360.0,
-                  color: withAlpha(gokuRadarGreen, (1.0 - ping) * 0.55), lineWidth: mLine(m, 1.8), cap: DashLineCap.round)
+                  color: withAlpha(gokuRadarGreen, (1.0 - ping) * 0.52), lineWidth: mLine(m, 1.6), cap: DashLineCap.round)
 
-        // Rotating radar scanner needle
         let sweepA = t * 1.85
         c.drawLine(x1: cx, y1: cy, x2: cx + dishR * dCos(sweepA), y2: cy + dishR * dSin(sweepA),
-                   color: withAlpha(gokuRadarGreen, 0.65), width: mLine(m, 1.6))
+                   color: withAlpha(gokuRadarGreen, 0.62), width: mLine(m, 1.5))
 
-        // Center red Dragon Radar self-pointer triangle
         let ptr = DashPath()
         let ps = dishR * 0.11
         ptr.moveTo(cx, cy - ps * 1.15)
@@ -1210,64 +1222,55 @@ private func gokuDragonRadarWidget(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuSta
         ptr.close()
         c.fillPath(path: ptr, color: gokuRed)
 
-        // 7 pulsing golden Dragon Ball blips (lit count reflects current Goku stage: 1..7)
         let litCount = g.index == 7 ? 7 : iClamp(g.index + 1, 1, 7)
         for i in 0..<7 {
             let bx = cx + gokuRadarBlipsX[i] * dishR
             let by = cy + gokuRadarBlipsY[i] * dishR
             let lit = i < litCount
             let pulse = 0.65 + 0.35 * dSin(t * 5.2 + toDouble(i) * 0.9)
-            let br = mPx(m, lit ? 4.4 : 2.6)
+            let br = mPx(m, lit ? 4.2 : 2.4)
             if lit {
                 c.drawRadialGlow(cx: bx, cy: by, radius: br * 3.0,
                                  innerColor: withAlpha(gokuDragonGold, 0.78 * pulse),
                                  outerColor: withAlpha(gokuDragonGold, 0.0))
                 c.fillCircle(cx: bx, cy: by, radius: br, color: withAlpha(gokuDragonGold, 0.96))
             } else {
-                c.fillCircle(cx: bx, cy: by, radius: br, color: withAlpha(gokuRadarGreen, 0.32))
+                c.fillCircle(cx: bx, cy: by, radius: br, color: withAlpha(gokuRadarGreen, 0.30))
             }
         }
     }
     c.restore()
 
-    // Subtle label below the dish
     let capText = simpleNav ? "RADAR NAV" : "龙珠雷达 · \(g.index == 7 ? 7 : g.index + 1)★"
-    gokuLabel(c, capText, cx, cy + dishR + mHy(m, 11.0), mSp(m, 11.5), withAlpha(g.secondary, 0.88), DashTextAlign.center)
+    gokuLabel(c, capText, cx, cy + dishR + mHy(m, 12.0), mSp(m, 11.5), withAlpha(g.secondary, 0.86), DashTextAlign.center)
 }
 
-private func gokuCapsuleBatteryCard(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette, _ box: DashRect, _ compact: Bool) {
+private func gokuFramelessBattery(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette, _ box: DashRect, _ compact: Bool) {
     let ctx = f.ctx
     let m = ctx.metrics
     guard ctx.signals.hasVehicleBattery || ctx.battery.voltageText != nil else { return }
 
-    let cut = mPx(m, 14.0)
-    let shell = gokuChamferPath(box, cut)
-    c.fillPath(path: shell, color: gokuGlassDark)
-    c.strokePath(path: shell, color: withAlpha(g.secondary, 0.48), lineWidth: mLine(m, 1.5))
-
-    // Glowing right accent stripe (mirrors left Scouter visor)
-    c.fillRect(
-        rect: DashRect(x: box.maxX - mWx(m, 3.5), y: box.minY + cut, width: mWx(m, 3.5), height: box.height - cut * 2.0),
-        color: g.secondary
-    )
-
-    let padL = box.minX + mWx(m, 14.0)
-    let padR = box.maxX - mWx(m, 16.0)
+    let padL = box.minX + mWx(m, 6.0)
+    let padR = box.maxX - mWx(m, 8.0)
     let h = box.height
 
-    // Top Capsule Corp badge
-    gokuLabel(c, "CAPSULE CORP", padL, box.minY + mHy(m, compact ? 16.0 : 19.0),
-              mSp(m, 11.5), withAlpha(g.primary, 0.90))
+    // Airy frameless right accent hairline (zero heavy box!)
+    c.fillRect(
+        rect: DashRect(x: box.maxX - mWx(m, 2.5), y: box.minY + h * 0.14, width: mWx(m, 2.5), height: h * 0.72),
+        color: withAlpha(g.secondary, 0.72)
+    )
+
+    gokuLabel(c, "CAPSULE ENERGY", padR, box.minY + mHy(m, compact ? 12.0 : 14.0),
+              mSp(m, 11.0), withAlpha(g.primary, 0.88), DashTextAlign.right)
 
     let hasPct = ctx.battery.percent != nil
     let main = hasPct ? ctx.battery.percentText : (ctx.battery.voltageText ?? "")
-    let pt = dMin(dMin(mSp(m, compact ? 52.0 : 60.0), h * 0.44), (padR - padL) / (0.62 * toDouble(iMax(1, strLen(main)))))
-    c.drawText(text: main, x: padR, y: box.minY + h * (compact ? 0.50 : 0.46), size: pt, weight: DashFontWeight.heavy,
-               color: g.coreWhite, align: DashTextAlign.right, monoDigits: true, glowColor: withAlpha(g.secondary, 0.72))
+    let pt = dMin(dMin(mSp(m, compact ? 48.0 : 58.0), h * 0.44), (padR - padL) / (0.60 * toDouble(iMax(1, strLen(main)))))
+    c.drawText(text: main, x: padR, y: box.minY + h * (compact ? 0.48 : 0.44), size: pt, weight: DashFontWeight.heavy,
+               color: g.coreWhite, align: DashTextAlign.right, monoDigits: true, glowColor: withAlpha(g.secondary, 0.68))
 
-    // Voltage + Range row
-    let infoY = box.minY + h * (compact ? 0.80 : 0.73)
-    let infoPt = dMin(mSp(m, 16.5), (padR - padL) * 0.088)
+    let infoY = box.minY + h * (compact ? 0.78 : 0.72)
+    let infoPt = dMin(mSp(m, 16.0), (padR - padL) * 0.095)
     if let km = ctx.s.vehicleRangeKm {
         if km >= 0.0 {
             gokuLabel(c, "\(fmt0(km)) km", padL, infoY, infoPt, g.primary)
@@ -1279,26 +1282,25 @@ private func gokuCapsuleBatteryCard(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuSt
         }
     }
 
-    // 7-Capsule Pill Battery Bar at bottom
     if let pct = ctx.battery.percent {
         let cells = 7
         let totalW = padR - padL
         let step = totalW / toDouble(cells)
-        let pillH = mHy(m, compact ? 7.0 : 8.5)
-        let pillY = box.maxY - mHy(m, compact ? 13.0 : 16.0)
+        let pillH = mHy(m, compact ? 6.5 : 7.5)
+        let pillY = box.maxY - mHy(m, compact ? 10.0 : 12.0)
         let litCells = roundInt(toDouble(pct) * toDouble(cells) / 100.0)
         for i in 0..<cells {
-            let pr = DashRect(x: padL + step * toDouble(i) + step * 0.07, y: pillY, width: step * 0.84, height: pillH)
+            let pr = DashRect(x: padL + step * toDouble(i) + step * 0.08, y: pillY, width: step * 0.84, height: pillH)
             let p = DashPath()
             p.addRoundedRect(pr, pillH * 0.48)
             let col = i == 0 ? g.danger : (i < 5 ? g.primary : g.secondary)
-            c.fillPath(path: p, color: i < litCells ? withAlpha(col, 0.96) : withAlpha(g.primary, 0.16))
+            c.fillPath(path: p, color: i < litCells ? withAlpha(col, 0.94) : withAlpha(g.primary, 0.16))
         }
     }
 }
 
 // ============================================================================
-// 6. TOP FLOATING SCOUTER STATUS HEADER (Clock + Form Badge | Weather + Trip + Tires)
+// 6. SLIM TOP HEADER (Frameless & Minimal)
 // ============================================================================
 private func gokuTireLevel(_ pressure: Double?, _ temp: Double?) -> Int {
     let p = pressure ?? 2.4
@@ -1402,18 +1404,10 @@ private func gokuWeatherIcon(_ condition: String) -> DashPath {
     return gokuThermometer
 }
 
-private func gokuTopScouterBar(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette) {
+private func gokuTopHeader(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette) {
     let ctx = f.ctx
     let m = ctx.metrics
     let bar = f.topBar
-
-    // Subtle translucent Scouter top strip with bottom ki hairline
-    c.fillLinearGradient(
-        rect: bar, x1: 0.0, y1: bar.minY, x2: 0.0, y2: bar.maxY,
-        colors: [rgba(4.0, 7.0, 16.0, 0.88), rgba(4.0, 7.0, 16.0, 0.42)],
-        locations: [0.0, 1.0]
-    )
-    c.drawLine(x1: bar.minX, y1: bar.maxY, x2: bar.maxX, y2: bar.maxY, color: withAlpha(g.primary, 0.34), width: mLine(m, 1.4))
 
     var left = bar.minX + mWx(m, 18.0)
     var right = bar.maxX - mWx(m, 18.0)
@@ -1428,30 +1422,26 @@ private func gokuTopScouterBar(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePa
     }
 
     let cy = bar.midY
-
-    // LEFT: Clock + 4-Star Dragon Ball + Active Form Pill
-    let clockPt = mSp(m, 19.0)
+    let clockPt = mSp(m, 18.5)
     gokuLabel(c, snapshotClockText(ctx.s), left, cy, clockPt, g.coreWhite)
     var lx = left + clockPt * 2.85 + mWx(m, 10.0)
 
-    let orbR = mPx(m, 7.5)
-    gokuDragonBallOrb(c, lx + orbR, cy, orbR, 4, true, g.primary, 1.0)
+    let orbR = mPx(m, 7.0)
+    gokuDragonBallOrb(c, lx + orbR, cy, orbR, 4, g.primary, 1.0)
     lx += orbR * 2.5
 
-    let formText = "\(g.cnTitle) · \(g.code)"
-    gokuLabel(c, formText, lx, cy, mSp(m, 15.5), g.secondary)
+    gokuLabel(c, "\(g.cnTitle) · \(g.code)", lx, cy, mSp(m, 15.0), g.secondary)
 
-    // RIGHT: Weather + Trip + Tire Pressure (drawn right-to-left cleanly)
     var rx = right
     let weather = ctx.s.weather
     if weather.hasData {
         if let deg = weather.temperatureC {
             let tempTxt = "\(fmt0(deg))°C"
-            let pt = mSp(m, 17.5)
+            let pt = mSp(m, 17.0)
             gokuLabel(c, tempTxt, rx, cy, pt, g.coreWhite, DashTextAlign.right)
             rx -= pt * (0.62 * toDouble(strLen(tempTxt))) + mWx(m, 6.0)
         }
-        let iconSz = mSp(m, 17.0)
+        let iconSz = mSp(m, 16.5)
         c.save()
         c.translate(dx: rx - iconSz * 0.55, dy: cy)
         c.scale(sx: iconSz / 20.0, sy: iconSz / 20.0)
@@ -1461,15 +1451,13 @@ private func gokuTopScouterBar(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePa
         rx -= iconSz * 1.25 + mWx(m, 10.0)
     }
 
-    // Trip distance
     let tripTxt = "TRIP \(fmt1(ctx.s.displayedTripDistanceKm))km"
-    let tripPt = mSp(m, 15.5)
-    gokuLabel(c, tripTxt, rx, cy, tripPt, withAlpha(g.coreWhite, 0.88), DashTextAlign.right)
+    let tripPt = mSp(m, 15.0)
+    gokuLabel(c, tripTxt, rx, cy, tripPt, withAlpha(g.coreWhite, 0.86), DashTextAlign.right)
     rx -= tripPt * (0.58 * toDouble(strLen(tripTxt))) + mWx(m, 12.0)
 
-    // Tire pressure (if available & space permits)
     let tires = ctx.s.tirePressure
-    if hasPriorityTirePressure(ctx) && tires.hasSamples && (rx - lx) > mWx(m, 200.0) {
+    if hasPriorityTirePressure(ctx) && tires.hasSamples && (rx - lx) > mWx(m, 190.0) {
         var tireStr = ""
         if let fp = tires.frontPressureBar {
             tireStr = "F \(fmt1(fp))"
@@ -1485,17 +1473,16 @@ private func gokuTopScouterBar(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePa
             let lvl = iMax(gokuTireLevel(tires.frontPressureBar, tires.frontTemperatureC),
                            gokuTireLevel(tires.rearPressureBar, tires.rearTemperatureC))
             let tCol = lvl == 2 ? gokuRed : (lvl == 1 ? gokuAmber : gokuSenzuGreen)
-            gokuLabel(c, tireStr, rx, cy, mSp(m, 15.0), tCol, DashTextAlign.right)
+            gokuLabel(c, tireStr, rx, cy, mSp(m, 14.5), tCol, DashTextAlign.right)
         }
     }
 }
 
 // ============================================================================
-// 7. BOTTOM CENTER-OUT KAMEHAMEHA KI SURGE RAIL + 8-FORM EVOLUTION TRACK
+// 7. SLIM BOTTOM 8-FORM EVOLUTION TRACK
 // ============================================================================
-private func gokuBottomKamehamehaRail(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette) {
+private func gokuBottomEvolutionRail(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePalette) {
     let m = f.ctx.metrics
-    let t = f.ctx.now
     let rail = f.bottomRail
     let ki = dClamp(f.state.kiNorm, 0.0, 1.0)
     let regen = f.ctx.fx.loadRegenFrac > 0.08
@@ -1514,43 +1501,17 @@ private func gokuBottomKamehamehaRail(_ c: DashCanvas, _ f: GokuFrame, _ g: Goku
     }
 
     let w = dMax(100.0, right - left)
-    let midX = left + w * 0.5
 
-    // Center-Out Kamehameha Ki Energy Bar (radiates outward from Goku's feet!)
-    let barH = mHy(m, 10.0)
-    let barY = rail.minY + mHy(m, 6.0)
-    let trackRect = DashRect(x: left, y: barY, width: w, height: barH)
-    let trackPath = DashPath()
-    trackPath.addRoundedRect(trackRect, barH * 0.5)
-    c.fillPath(path: trackPath, color: withAlpha(beamColor, 0.16))
-    c.strokePath(path: trackPath, color: withAlpha(beamColor, 0.42), lineWidth: mLine(m, 1.0))
+    // Sleek Ki progress hairline at top of bottom rail
+    let lineY = rail.minY + mHy(m, 3.0)
+    c.drawLine(x1: left, y1: lineY, x2: right, y2: lineY, color: withAlpha(beamColor, 0.18), width: mLine(m, 2.0))
+    let fillX = left + w * dClamp(0.06 + 0.94 * ki, 0.06, 1.0)
+    c.drawLine(x1: left, y1: lineY, x2: fillX, y2: lineY, color: beamColor, width: mLine(m, 2.6))
+    c.drawRadialGlow(cx: fillX, cy: lineY, radius: mPx(m, 10.0),
+                     innerColor: withAlpha(g.coreWhite, 0.90), outerColor: withAlpha(beamColor, 0.0))
 
-    let halfSpan = dMax(barH * 1.2, (w * 0.5) * dClamp(0.08 + 0.92 * ki, 0.08, 1.0))
-    let beamRect = DashRect(x: midX - halfSpan, y: barY, width: halfSpan * 2.0, height: barH)
-    let beamPath = DashPath()
-    beamPath.addRoundedRect(beamRect, barH * 0.5)
-    c.save()
-    c.clipPath(path: beamPath)
-    c.fillLinearGradient(
-        rect: beamRect, x1: beamRect.minX, y1: beamRect.midY, x2: beamRect.maxX, y2: beamRect.midY,
-        colors: [beamColor, g.secondary, g.coreWhite, g.secondary, beamColor],
-        locations: [0.0, 0.30, 0.50, 0.70, 1.0]
-    )
-    // Twin outward-traveling Ki pulses from center
-    let pulse = dRem(t * 1.15, 1.0)
-    let offset = pulse * halfSpan
-    c.drawRadialGlow(cx: midX - offset, cy: beamRect.midY, radius: barH * 2.0,
-                     innerColor: withAlpha(g.coreWhite, 0.85), outerColor: withAlpha(g.coreWhite, 0.0))
-    c.drawRadialGlow(cx: midX + offset, cy: beamRect.midY, radius: barH * 2.0,
-                     innerColor: withAlpha(g.coreWhite, 0.85), outerColor: withAlpha(g.coreWhite, 0.0))
-    c.restore()
-
-    // Central Kamehameha ignition core orb directly beneath Goku
-    c.drawRadialGlow(cx: midX, cy: barY + barH * 0.5, radius: mPx(m, 16.0),
-                     innerColor: withAlpha(g.coreWhite, 0.92), outerColor: withAlpha(beamColor, 0.0))
-
-    // 8-Form Evolution Track directly below the Ki bar (小时候 -> 极意)
-    let trackY = barY + barH + mHy(m, 16.0)
+    // 8-Form Evolution Track (小时候 -> 极意)
+    let trackY = rail.minY + mHy(m, 20.0)
     let step = w / 8.0
     for i in 0..<8 {
         let st = gokuStages[i]
@@ -1559,14 +1520,14 @@ private func gokuBottomKamehamehaRail(_ c: DashCanvas, _ f: GokuFrame, _ g: Goku
         let isPast = i < g.index
 
         if isActive {
-            let pillW = step * 0.90
-            let pillH = mHy(m, 20.0)
+            let pillW = step * 0.86
+            let pillH = mHy(m, 19.0)
             let pr = DashRect(x: sx - pillW * 0.5, y: trackY - pillH * 0.5, width: pillW, height: pillH)
             let pp = DashPath()
-            pp.addRoundedRect(pr, pillH * 0.45)
-            c.fillPath(path: pp, color: withAlpha(g.primary, 0.28))
-            c.strokePath(path: pp, color: g.primary, lineWidth: mLine(m, 1.4))
-            gokuLabel(c, st.shortCn, sx, trackY, mSp(m, 12.5), g.coreWhite, DashTextAlign.center)
+            pp.addRoundedRect(pr, pillH * 0.46)
+            c.fillPath(path: pp, color: withAlpha(g.primary, 0.26))
+            c.strokePath(path: pp, color: g.primary, lineWidth: mLine(m, 1.3))
+            gokuLabel(c, st.shortCn, sx, trackY, mSp(m, 12.0), g.coreWhite, DashTextAlign.center)
         } else {
             let col = isPast ? withAlpha(gokuDragonGold, 0.82) : withAlpha(g.coreWhite, 0.34)
             gokuLabel(c, st.shortCn, sx, trackY, mSp(m, 11.5), col, DashTextAlign.center)
@@ -1580,43 +1541,34 @@ private func gokuBottomKamehamehaRail(_ c: DashCanvas, _ f: GokuFrame, _ g: Goku
 private func gokuTransitionFlash(_ c: DashCanvas, _ f: GokuFrame, _ old: GokuStagePalette,
                                  _ new: GokuStagePalette, _ portrait: DashRect, _ p: Double) {
     let m = f.ctx.metrics
-    let cx = portrait.midX
-    let cy = portrait.midY
+    let cx = f.orbCenterX
+    let cy = f.orbCenterY
     let flashPeak = 0.32
     let flashEnv = p < flashPeak
         ? smoothstep(p / flashPeak)
         : 1.0 - smoothstep((p - flashPeak) / (1.0 - flashPeak))
 
     let wave = gokuQuartOut(p)
-    let ringR = mPx(m, 34.0) + gokuDistance(f.screen.width, f.screen.height) * 0.58 * wave
+    let ringR = f.orbRadius * 0.65 + gokuDistance(f.screen.width, f.screen.height) * 0.56 * wave
     c.drawArc(cx: cx, cy: cy, radius: ringR, startDeg: 0.0, endDeg: 360.0,
               color: withAlpha(new.primary, 0.64 * (1.0 - p)), lineWidth: mLine(m, 14.0 * (1.0 - p * 0.65)), cap: DashLineCap.round)
     c.drawArc(cx: cx, cy: cy, radius: ringR * 0.84, startDeg: 0.0, endDeg: 360.0,
               color: withAlpha(new.coreWhite, 0.86 * (1.0 - p)), lineWidth: mLine(m, 3.6), cap: DashLineCap.round)
 
     c.drawRadialGradient(
-        cx: cx, cy: cy, radius: mPx(m, 280.0 + 180.0 * wave),
+        cx: portrait.midX, cy: portrait.midY, radius: mPx(m, 240.0 + 140.0 * wave),
         colors: [
-            withAlpha(new.coreWhite, 0.90 * flashEnv),
-            withAlpha(new.primary, 0.54 * flashEnv),
+            withAlpha(new.coreWhite, 0.82 * flashEnv),
+            withAlpha(new.primary, 0.46 * flashEnv),
             withAlpha(new.primary, 0.0)
         ],
         locations: [0.0, 0.45, 1.0]
     )
 
-    let streaks = DashPath()
-    for i in 0..<18 {
-        let a = toDouble(i) * 2.0 * DASH_PI / 18.0 + 0.19 * toDouble(new.index)
-        let innerR = mPx(m, 36.0 + 190.0 * wave)
-        let len = mPx(m, 75.0 + 65.0 * hashUnit(i, 61)) * (1.0 - p * 0.4)
-        gokuStreak(streaks, cx + innerR * dCos(a), cy + innerR * dSin(a), len * dCos(a), len * dSin(a), mPx(m, 3.0))
-    }
-    c.fillPath(path: streaks, color: withAlpha(new.secondary, 0.80 * flashEnv))
-
     let titleAlpha = dClamp(dMin(p / 0.18, (1.0 - p) / 0.30), 0.0, 1.0)
     if titleAlpha > 0.02 {
-        let bannerY = f.topBar.maxY + mHy(m, 24.0)
-        gokuLabel(c, "★ \(new.cnTitle) · \(new.engTag) ★", cx, bannerY, mSp(m, 19.0),
+        let bannerY = f.topBar.maxY + mHy(m, 20.0)
+        gokuLabel(c, "★ \(new.cnTitle) · \(new.engTag) ★", cx, bannerY, mSp(m, 18.0),
                   withAlpha(new.coreWhite, titleAlpha), DashTextAlign.center)
     }
 }
