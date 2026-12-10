@@ -1,17 +1,25 @@
 #!/usr/bin/env python3
-"""Validate themes/goku and package dist/Goku-<version>.ndtheme for NinebotDash."""
+"""Multi-theme validator and .ndtheme packager driven by ninebot-themes.json.
+
+Usage:
+  python3 scripts/package_theme.py              # Validate & package all themes in ninebot-themes.json
+  python3 scripts/package_theme.py goku         # Validate & package only themes/goku
+  python3 scripts/package_theme.py themes/goku  # Also accepts relative path
+"""
 
 from __future__ import annotations
 
 import json
+import shutil
 import struct
+import subprocess
+import sys
 import zipfile
 from pathlib import Path
 from typing import Tuple
 
 ROOT = Path(__file__).resolve().parent.parent
-THEME_DIR = ROOT / "themes" / "goku"
-MANIFEST_PATH = THEME_DIR / "theme.json"
+INDEX_PATH = ROOT / "ninebot-themes.json"
 DIST_DIR = ROOT / "dist"
 RGBA_BUDGET_BYTES = 24 * 1024 * 1024
 
@@ -47,19 +55,36 @@ def image_dimensions(path: Path) -> Tuple[int, int]:
     raise ValueError(f"Unsupported image format: {path}")
 
 
-def validate_and_package() -> Path:
-    manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
-    entry_file = THEME_DIR / manifest["entryFile"]
-    if not entry_file.is_file():
-        raise SystemExit(f"Missing entryFile: {entry_file}")
+def check_swift_syntax(entry_file: Path) -> None:
+    swiftc = shutil.which("swiftc")
+    if not swiftc:
+        return
+    res = subprocess.run([swiftc, "-parse", str(entry_file)], capture_output=True, text=True)
+    if res.returncode != 0:
+        raise SystemExit(f"[ERROR] Swift syntax check failed for {entry_file}:\n{res.stderr}")
 
-    preview = THEME_DIR / manifest["preview"]
+
+def validate_and_package_theme(rel_dir: str) -> Path:
+    theme_dir = (ROOT / rel_dir).resolve()
+    manifest_path = theme_dir / "theme.json"
+    if not manifest_path.is_file():
+        raise SystemExit(f"[ERROR] Missing theme.json in {rel_dir}")
+
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    theme_id = manifest["id"]
+    entry_file = theme_dir / manifest["entryFile"]
+    if not entry_file.is_file():
+        raise SystemExit(f"[ERROR] [{theme_id}] Missing entryFile: {entry_file}")
+
+    check_swift_syntax(entry_file)
+
+    preview = theme_dir / manifest["preview"]
     if not preview.is_file():
-        raise SystemExit(f"Missing preview: {preview} (run scripts/slice_goku_sheet.py first)")
+        raise SystemExit(f"[ERROR] [{theme_id}] Missing preview: {preview}")
 
     total_rgba = 0
     files_to_pack: list[tuple[Path, str]] = [
-        (MANIFEST_PATH, "theme.json"),
+        (manifest_path, "theme.json"),
         (entry_file, manifest["entryFile"]),
         (preview, manifest["preview"]),
     ]
@@ -68,17 +93,17 @@ def validate_and_package() -> Path:
     total_rgba += pw * ph * 4
 
     for rel in manifest.get("assets", []):
-        asset_path = THEME_DIR / rel
+        asset_path = theme_dir / rel
         if not asset_path.is_file():
-            raise SystemExit(f"Missing asset: {asset_path} (run scripts/slice_goku_sheet.py first)")
+            raise SystemExit(f"[ERROR] [{theme_id}] Missing asset: {asset_path}")
         w, h = image_dimensions(asset_path)
         total_rgba += w * h * 4
         files_to_pack.append((asset_path, rel))
 
     mib = total_rgba / (1024 * 1024)
-    print(f"[CHECK] Total decoded RGBA memory: {mib:.2f} MiB / 24.00 MiB")
+    print(f"[CHECK] [{theme_id}] Decoded RGBA memory: {mib:.2f} MiB / 24.00 MiB")
     if total_rgba > RGBA_BUDGET_BYTES:
-        raise SystemExit(f"Asset RGBA memory ({mib:.2f} MiB) exceeds NinebotDash 24 MiB limit!")
+        raise SystemExit(f"[ERROR] [{theme_id}] Asset RGBA memory ({mib:.2f} MiB) exceeds 24 MiB limit!")
 
     DIST_DIR.mkdir(parents=True, exist_ok=True)
     out_path = DIST_DIR / f"{manifest['name']}-{manifest['version']}.ndtheme"
@@ -86,9 +111,31 @@ def validate_and_package() -> Path:
         for src, arcname in files_to_pack:
             zf.write(src, arcname=arcname)
 
-    print(f"[OK] Packaged {out_path.relative_to(ROOT)} ({out_path.stat().st_size / 1024:.1f} KiB)")
+    print(f"[OK] [{theme_id}] Packaged {out_path.relative_to(ROOT)} ({out_path.stat().st_size / 1024:.1f} KiB)")
     return out_path
 
 
+def main() -> None:
+    if not INDEX_PATH.is_file():
+        raise SystemExit(f"[ERROR] Missing multi-theme index: {INDEX_PATH}")
+    index = json.loads(INDEX_PATH.read_text(encoding="utf-8"))
+    all_themes: list[str] = index.get("themes", [])
+    if not all_themes:
+        raise SystemExit("[ERROR] ninebot-themes.json has no entries under 'themes'")
+
+    targets = all_themes
+    if len(sys.argv) > 1:
+        requested = set(sys.argv[1:])
+        targets = [
+            t for t in all_themes
+            if t in requested or Path(t).name in requested
+        ]
+        if not targets:
+            raise SystemExit(f"[ERROR] No matching themes found for {sorted(requested)} in {all_themes}")
+
+    for rel_dir in targets:
+        validate_and_package_theme(rel_dir)
+
+
 if __name__ == "__main__":
-    validate_and_package()
+    main()
