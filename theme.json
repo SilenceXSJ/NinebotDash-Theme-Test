@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "goku",
+  "version": "1.0.0",
+  "name": "GOKU",
+  "shortTag": "八形态气焰",
+  "subtitle": "孙悟空八大形态 · 随实时功率动态觉醒",
+  "description": "根据电摩实时输出功率在八大经典形态间动态切换：小时候（筋斗云）、长大黑发、超赛1、超赛2、超赛3、超赛神·红、超赛蓝与自在极意。支持迟滞防抖、跨阶瞬切、动能回收惯性、氮气爆发超频与无遮挡角色全屏动态气焰。",
+  "author": "SilenceXSJ",
+  "authorUrl": "https://github.com/SilenceXSJ",
+  "appearance": "dark",
+  "license": "GPL-3.0-only",
+  "brands": [
+    "all"
+  ],
+  "screens": [
+    "all"
+  ],
+  "tags": [
+    "anime",
+    "racing",
+    "dynamic"
+  ],
+  "entryFile": "themes/goku/GokuTheme.swift",
+  "entry": "drawGokuTheme",
+  "preview": "themes/goku/preview.jpg",
+  "assets": [
+    "themes/goku/assets/goku_stage_1.png",
+    "themes/goku/assets/goku_stage_2.png",
+    "themes/goku/assets/goku_stage_3.png",
+    "themes/goku/assets/goku_stage_4.png",
+    "themes/goku/assets/goku_stage_5.png",
+    "themes/goku/assets/goku_stage_6.png",
+    "themes/goku/assets/goku_stage_7.png",
+    "themes/goku/assets/goku_stage_8.png"
+  ],
+  "capabilities": {
+    "reactive": true,
+    "navigation": true,
+    "mapBackdrop": true,
+    "continuousDynamic": true,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": false,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}
