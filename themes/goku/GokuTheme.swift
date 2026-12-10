@@ -677,7 +677,10 @@ private func gokuTwinHaloArcs(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePal
     }
 
     // RIGHT FLANKING ARC: Capsule Battery Reserve (-48° -> +48°, filling bottom-up)
-    let batFrac = f.ctx.battery.percent != nil ? dClamp(toDouble(f.ctx.battery.percent!) / 100.0, 0.0, 1.0) : 0.75
+    var batFrac = 0.75
+    if let pct = f.ctx.battery.percent {
+        batFrac = dClamp(toDouble(pct) / 100.0, 0.0, 1.0)
+    }
     let rightColor = batFrac <= 0.20 ? gokuRed : (batFrac <= 0.35 ? gokuAmber : g.secondary)
     c.drawArc(cx: cx, cy: cy, radius: r, startDeg: -48.0, endDeg: 48.0,
               color: withAlpha(g.secondary, 0.15), lineWidth: mLine(m, 9.0), cap: DashLineCap.round)
@@ -1174,8 +1177,8 @@ private func gokuDragonRadarWidget(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuSta
         c.drawLine(x1: cx + d, y1: cy - dishR, x2: cx + d, y2: cy + dishR, color: gridColor, width: mLine(m, 1.0))
         c.drawLine(x1: cx - dishR, y1: cy + d, x2: cx + dishR, y2: cy + d, color: gridColor, width: mLine(m, 1.0))
     }
-    c.drawArc(cx: cx, cy: cy, radius: dishR * 0.38, startDeg: 0.0, endDeg: 360.0, color: withAlpha(gokuRadarGreen, 0.28), lineWidth: mLine(m, 1.0))
-    c.drawArc(cx: cx, cy: cy, radius: dishR * 0.74, startDeg: 0.0, endDeg: 360.0, color: withAlpha(gokuRadarGreen, 0.22), lineWidth: mLine(m, 1.0))
+    c.drawArc(cx: cx, cy: cy, radius: dishR * 0.38, startDeg: 0.0, endDeg: 360.0, color: withAlpha(gokuRadarGreen, 0.28), lineWidth: mLine(m, 1.0), cap: DashLineCap.round)
+    c.drawArc(cx: cx, cy: cy, radius: dishR * 0.74, startDeg: 0.0, endDeg: 360.0, color: withAlpha(gokuRadarGreen, 0.22), lineWidth: mLine(m, 1.0), cap: DashLineCap.round)
 
     if simpleNav {
         // Smart mode: Dragon Radar transforms into Turn-by-Turn Navigation Radar!
@@ -1190,7 +1193,7 @@ private func gokuDragonRadarWidget(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuSta
         // Expanding circular radar ping wave
         let ping = dRem(t * 0.65, 1.0)
         c.drawArc(cx: cx, cy: cy, radius: dishR * ping, startDeg: 0.0, endDeg: 360.0,
-                  color: withAlpha(gokuRadarGreen, (1.0 - ping) * 0.55), lineWidth: mLine(m, 1.8))
+                  color: withAlpha(gokuRadarGreen, (1.0 - ping) * 0.55), lineWidth: mLine(m, 1.8), cap: DashLineCap.round)
 
         // Rotating radar scanner needle
         let sweepA = t * 1.85
@@ -1270,8 +1273,10 @@ private func gokuCapsuleBatteryCard(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuSt
             gokuLabel(c, "\(fmt0(km)) km", padL, infoY, infoPt, g.primary)
         }
     }
-    if hasPct, let voltage = ctx.battery.voltageText {
-        gokuLabel(c, voltage, padR, infoY, infoPt, g.secondary, DashTextAlign.right)
+    if hasPct {
+        if let voltage = ctx.battery.voltageText {
+            gokuLabel(c, voltage, padR, infoY, infoPt, g.secondary, DashTextAlign.right)
+        }
     }
 
     // 7-Capsule Pill Battery Bar at bottom
@@ -1467,11 +1472,14 @@ private func gokuTopScouterBar(_ c: DashCanvas, _ f: GokuFrame, _ g: GokuStagePa
     if hasPriorityTirePressure(ctx) && tires.hasSamples && (rx - lx) > mWx(m, 200.0) {
         var tireStr = ""
         if let fp = tires.frontPressureBar {
-            tireStr += "F \(fmt1(fp))"
+            tireStr = "F \(fmt1(fp))"
         }
         if let rp = tires.rearPressureBar {
-            if !tireStr.isEmpty { tireStr += " · " }
-            tireStr += "R \(fmt1(rp))"
+            if !tireStr.isEmpty {
+                tireStr = "\(tireStr) · R \(fmt1(rp))"
+            } else {
+                tireStr = "R \(fmt1(rp))"
+            }
         }
         if !tireStr.isEmpty {
             let lvl = iMax(gokuTireLevel(tires.frontPressureBar, tires.frontTemperatureC),
