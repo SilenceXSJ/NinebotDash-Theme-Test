@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Multi-theme validator and .ndtheme packager driven by ninebot-themes.json.
 
+Also keeps root theme.json synced to the first theme in ninebot-themes.json
+(matching NinebotDash-Theme-EVA) so both root Git imports and subpath imports work.
+
 Usage:
   python3 scripts/package_theme.py              # Validate & package all themes in ninebot-themes.json
   python3 scripts/package_theme.py goku         # Validate & package only themes/goku
@@ -20,6 +23,7 @@ from typing import Tuple
 
 ROOT = Path(__file__).resolve().parent.parent
 INDEX_PATH = ROOT / "ninebot-themes.json"
+ROOT_MANIFEST_PATH = ROOT / "theme.json"
 DIST_DIR = ROOT / "dist"
 RGBA_BUDGET_BYTES = 24 * 1024 * 1024
 
@@ -62,6 +66,23 @@ def check_swift_syntax(entry_file: Path) -> None:
     res = subprocess.run([swiftc, "-parse", str(entry_file)], capture_output=True, text=True)
     if res.returncode != 0:
         raise SystemExit(f"[ERROR] Swift syntax check failed for {entry_file}:\n{res.stderr}")
+
+
+def sync_root_manifest(first_rel_dir: str) -> None:
+    theme_dir = (ROOT / first_rel_dir).resolve()
+    manifest = json.loads((theme_dir / "theme.json").read_text(encoding="utf-8"))
+    prefix = first_rel_dir.strip("/") + "/"
+    root_manifest = {
+        **manifest,
+        "entryFile": prefix + manifest["entryFile"],
+        "preview": prefix + manifest["preview"],
+        "assets": [prefix + p for p in manifest.get("assets", [])],
+    }
+    ROOT_MANIFEST_PATH.write_text(
+        json.dumps(root_manifest, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    print(f"[SYNC] Updated root theme.json -> {first_rel_dir}")
 
 
 def validate_and_package_theme(rel_dir: str) -> Path:
@@ -122,6 +143,8 @@ def main() -> None:
     all_themes: list[str] = index.get("themes", [])
     if not all_themes:
         raise SystemExit("[ERROR] ninebot-themes.json has no entries under 'themes'")
+
+    sync_root_manifest(all_themes[0])
 
     targets = all_themes
     if len(sys.argv) > 1:
